@@ -1,0 +1,384 @@
+{
+  "questions": [
+    {
+      "part": "ML/DL 기초",
+      "questionEN": "Explain a supervised learning project you worked on. What target variable did you predict, and how did you define success?",
+      "questionKR": "수행했던 지도학습 프로젝트를 설명해 주세요. 어떤 목표 변수를 예측했고 성공 기준은 어떻게 정의했나요?",
+      "docRef": "Q001. Supervised Learning",
+      "pinnedSlot": null
+    },
+    {
+      "part": "ML/DL 기초",
+      "questionEN": "How would you choose between a simple baseline model and a more complex deep learning model for a business problem?",
+      "questionKR": "비즈니스 문제에서 단순한 baseline 모델과 복잡한 딥러닝 모델 중 무엇을 선택할지 어떻게 판단하나요?",
+      "docRef": "Q002. Model Selection",
+      "pinnedSlot": null
+    },
+    {
+      "part": "ML/DL 기초",
+      "questionEN": "Can you explain how a neural network learns from data, using a project example if possible?",
+      "questionKR": "가능하다면 프로젝트 예시를 들어 신경망이 데이터로부터 학습하는 과정을 설명해 주세요.",
+      "docRef": "Q003. Neural Networks",
+      "pinnedSlot": null
+    },
+    {
+      "part": "ML/DL 기초",
+      "questionEN": "When would you use a convolutional neural network, and what makes it effective for vision-related tasks?",
+      "questionKR": "합성곱 신경망은 언제 사용하며, 비전 관련 작업에서 효과적인 이유는 무엇인가요?",
+      "docRef": "Q004. CNNs",
+      "pinnedSlot": null
+    },
+    {
+      "part": "ML/DL 기초",
+      "questionEN": "How do RNNs, LSTMs, or GRUs handle sequential data, and what limitations have you seen in practice?",
+      "questionKR": "RNN, LSTM, GRU는 순차 데이터를 어떻게 처리하며, 실무에서 어떤 한계를 보았나요?",
+      "docRef": "Q005. Sequence Models",
+      "pinnedSlot": null
+    },
+    {
+      "part": "ML/DL 기초",
+      "questionEN": "What problem did the transformer architecture solve compared to earlier sequence models?",
+      "questionKR": "Transformer 아키텍처는 이전 순차 모델과 비교해 어떤 문제를 해결했나요?",
+      "docRef": "Q006. Transformers",
+      "pinnedSlot": null
+    },
+    {
+      "part": "ML/DL 기초",
+      "questionEN": "Can you explain the attention mechanism and why it is important in modern AI systems?",
+      "questionKR": "Attention 메커니즘을 설명하고 현대 AI 시스템에서 중요한 이유를 말해 주세요.",
+      "docRef": "Q007. Attention",
+      "pinnedSlot": null
+    },
+    {
+      "part": "LLM/생성형 AI/RAG",
+      "questionEN": "Describe a use case where a large language model would be valuable. What would be the main risks?",
+      "questionKR": "대규모 언어 모델이 가치 있게 쓰일 수 있는 사례를 설명해 주세요. 주요 위험은 무엇인가요?",
+      "docRef": "Q008. LLM Use Case",
+      "pinnedSlot": null
+    },
+    {
+      "part": "LLM/생성형 AI/RAG",
+      "questionEN": "How do you design and evaluate prompts for a language model application?",
+      "questionKR": "언어 모델 애플리케이션의 prompt를 어떻게 설계하고 평가하나요?",
+      "docRef": "Q009. Prompt Engineering",
+      "pinnedSlot": null
+    },
+    {
+      "part": "LLM/생성형 AI/RAG",
+      "questionEN": "When would you fine-tune a model instead of using prompting alone?",
+      "questionKR": "Prompt만 사용하는 대신 모델 fine-tuning을 선택하는 경우는 언제인가요?",
+      "docRef": "Q010. Fine-Tuning",
+      "pinnedSlot": null
+    },
+    {
+      "part": "LLM/생성형 AI/RAG",
+      "questionEN": "How would you design a retrieval-augmented generation pipeline for internal company documents?",
+      "questionKR": "사내 문서를 위한 RAG 파이프라인을 어떻게 설계하겠습니까?",
+      "docRef": "Q011. RAG",
+      "pinnedSlot": null
+    },
+    {
+      "part": "LLM/생성형 AI/RAG",
+      "questionEN": "What are embeddings, and how would you evaluate whether they are useful for search or recommendation?",
+      "questionKR": "Embedding이란 무엇이며, 검색이나 추천에 유용한지 어떻게 평가하나요?",
+      "docRef": "Q012. Embeddings",
+      "pinnedSlot": null
+    },
+    {
+      "part": "LLM/생성형 AI/RAG",
+      "questionEN": "What techniques would you use to reduce hallucinations in a generative AI system?",
+      "questionKR": "생성형 AI 시스템에서 hallucination을 줄이기 위해 어떤 기법을 사용하겠습니까?",
+      "docRef": "Q013. Hallucination",
+      "pinnedSlot": null
+    },
+    {
+      "part": "LLM/생성형 AI/RAG",
+      "questionEN": "What is an AI agent, and what guardrails would you add before deploying one in production?",
+      "questionKR": "AI agent란 무엇이며, 운영 환경에 배포하기 전에 어떤 guardrail을 두겠습니까?",
+      "docRef": "Q014. Agents",
+      "pinnedSlot": null
+    },
+    {
+      "part": "데이터/특징/평가",
+      "questionEN": "How do you assess whether a dataset is good enough to train a reliable model?",
+      "questionKR": "신뢰할 수 있는 모델을 학습하기에 데이터셋이 충분히 좋은지 어떻게 판단하나요?",
+      "docRef": "Q015. Data Quality",
+      "pinnedSlot": null
+    },
+    {
+      "part": "데이터/특징/평가",
+      "questionEN": "What is data leakage, and how would you detect it before deployment?",
+      "questionKR": "Data leakage란 무엇이며 배포 전에 어떻게 발견하겠습니까?",
+      "docRef": "Q016. Data Leakage",
+      "pinnedSlot": null
+    },
+    {
+      "part": "데이터/특징/평가",
+      "questionEN": "How would you handle missing values in a dataset, and how would you validate your choice?",
+      "questionKR": "데이터셋의 결측값을 어떻게 처리하고 그 선택을 어떻게 검증하나요?",
+      "docRef": "Q017. Missing Values",
+      "pinnedSlot": null
+    },
+    {
+      "part": "데이터/특징/평가",
+      "questionEN": "How do you handle class imbalance, and what tradeoffs come with oversampling or undersampling?",
+      "questionKR": "Class imbalance를 어떻게 처리하며 oversampling과 undersampling에는 어떤 tradeoff가 있나요?",
+      "docRef": "Q018. Imbalanced Data",
+      "pinnedSlot": null
+    },
+    {
+      "part": "데이터/특징/평가",
+      "questionEN": "Tell me about a feature engineering decision that improved model performance.",
+      "questionKR": "모델 성능을 향상시킨 feature engineering 의사결정 사례를 말해 주세요.",
+      "docRef": "Q019. Feature Engineering",
+      "pinnedSlot": null
+    },
+    {
+      "part": "데이터/특징/평가",
+      "questionEN": "How would you choose between accuracy, precision, recall, F1, and AUC for a classification task?",
+      "questionKR": "분류 문제에서 accuracy, precision, recall, F1, AUC 중 어떤 지표를 사용할지 어떻게 선택하나요?",
+      "docRef": "Q020. Metrics",
+      "pinnedSlot": null
+    },
+    {
+      "part": "데이터/특징/평가",
+      "questionEN": "After a model performs poorly, how would you investigate the root cause?",
+      "questionKR": "모델 성능이 좋지 않을 때 원인을 어떻게 조사하나요?",
+      "docRef": "Q021. Error Analysis",
+      "pinnedSlot": null
+    },
+    {
+      "part": "학습/최적화",
+      "questionEN": "How do you diagnose and reduce overfitting during model training?",
+      "questionKR": "모델 학습 중 overfitting을 어떻게 진단하고 줄이나요?",
+      "docRef": "Q022. Overfitting",
+      "pinnedSlot": null
+    },
+    {
+      "part": "학습/최적화",
+      "questionEN": "Compare dropout, weight decay, and early stopping. When would you use each one?",
+      "questionKR": "Dropout, weight decay, early stopping을 비교하고 각각 언제 사용할지 설명해 주세요.",
+      "docRef": "Q023. Regularization",
+      "pinnedSlot": null
+    },
+    {
+      "part": "학습/최적화",
+      "questionEN": "How do you select and tune the learning rate for a training run?",
+      "questionKR": "학습 과정에서 learning rate를 어떻게 선택하고 조정하나요?",
+      "docRef": "Q024. Learning Rate",
+      "pinnedSlot": null
+    },
+    {
+      "part": "학습/최적화",
+      "questionEN": "What is the difference between SGD and Adam, and how can optimizer choice affect convergence?",
+      "questionKR": "SGD와 Adam의 차이는 무엇이며 optimizer 선택이 convergence에 어떤 영향을 주나요?",
+      "docRef": "Q025. Optimizers",
+      "pinnedSlot": null
+    },
+    {
+      "part": "학습/최적화",
+      "questionEN": "Why are batch normalization and layer normalization useful, and when might one be preferred?",
+      "questionKR": "Batch normalization과 layer normalization은 왜 유용하며, 어떤 상황에서 하나를 더 선호하나요?",
+      "docRef": "Q026. Normalization",
+      "pinnedSlot": null
+    },
+    {
+      "part": "학습/최적화",
+      "questionEN": "What information should be tracked for each ML experiment to make results reproducible?",
+      "questionKR": "ML 실험 결과를 재현 가능하게 만들기 위해 어떤 정보를 기록해야 하나요?",
+      "docRef": "Q027. Experiment Tracking",
+      "pinnedSlot": null
+    },
+    {
+      "part": "학습/최적화",
+      "questionEN": "How would you reduce model size or inference cost while preserving acceptable quality?",
+      "questionKR": "허용 가능한 품질을 유지하면서 모델 크기나 inference 비용을 어떻게 줄이겠습니까?",
+      "docRef": "Q028. Model Compression",
+      "pinnedSlot": null
+    },
+    {
+      "part": "배포/MLOps/운영",
+      "questionEN": "Describe the steps required to move a model from notebook experimentation to production service.",
+      "questionKR": "Notebook 실험 단계의 모델을 운영 서비스로 옮기기 위해 필요한 단계를 설명해 주세요.",
+      "docRef": "Q029. Deployment",
+      "pinnedSlot": null
+    },
+    {
+      "part": "배포/MLOps/운영",
+      "questionEN": "How would you optimize inference latency for a user-facing AI feature?",
+      "questionKR": "사용자-facing AI 기능의 inference latency를 어떻게 최적화하겠습니까?",
+      "docRef": "Q030. Inference Latency",
+      "pinnedSlot": null
+    },
+    {
+      "part": "배포/MLOps/운영",
+      "questionEN": "What should be monitored after deploying an AI model?",
+      "questionKR": "AI 모델을 배포한 후 무엇을 모니터링해야 하나요?",
+      "docRef": "Q031. Monitoring",
+      "pinnedSlot": null
+    },
+    {
+      "part": "배포/MLOps/운영",
+      "questionEN": "How would you detect data drift or model performance degradation over time?",
+      "questionKR": "시간이 지나며 발생하는 data drift나 모델 성능 저하를 어떻게 감지하나요?",
+      "docRef": "Q032. Drift",
+      "pinnedSlot": null
+    },
+    {
+      "part": "배포/MLOps/운영",
+      "questionEN": "What signals would tell you that a model should be retrained?",
+      "questionKR": "모델을 재학습해야 한다고 판단하는 신호는 무엇인가요?",
+      "docRef": "Q033. Retraining",
+      "pinnedSlot": null
+    },
+    {
+      "part": "배포/MLOps/운영",
+      "questionEN": "How does CI/CD for machine learning differ from CI/CD for typical software services?",
+      "questionKR": "머신러닝의 CI/CD는 일반 소프트웨어 서비스의 CI/CD와 어떻게 다른가요?",
+      "docRef": "Q034. CI/CD for ML",
+      "pinnedSlot": null
+    },
+    {
+      "part": "배포/MLOps/운영",
+      "questionEN": "If a newly deployed model performs worse than expected, how would you roll it back safely?",
+      "questionKR": "새로 배포한 모델이 예상보다 나쁘게 동작하면 어떻게 안전하게 rollback하겠습니까?",
+      "docRef": "Q035. Rollback",
+      "pinnedSlot": null
+    },
+    {
+      "part": "책임 있는 AI/보안/설명가능성",
+      "questionEN": "How would you detect and reduce bias in an AI model?",
+      "questionKR": "AI 모델의 bias를 어떻게 발견하고 줄이겠습니까?",
+      "docRef": "Q036. Bias",
+      "pinnedSlot": null
+    },
+    {
+      "part": "책임 있는 AI/보안/설명가능성",
+      "questionEN": "What does fairness mean in an AI system, and how would you measure it?",
+      "questionKR": "AI 시스템에서 fairness란 무엇이며 어떻게 측정하나요?",
+      "docRef": "Q037. Fairness",
+      "pinnedSlot": null
+    },
+    {
+      "part": "책임 있는 AI/보안/설명가능성",
+      "questionEN": "When is model explainability required, and how would you explain predictions to non-technical users?",
+      "questionKR": "모델 설명가능성은 언제 필요하며 비기술 사용자에게 예측 결과를 어떻게 설명하나요?",
+      "docRef": "Q038. Explainability",
+      "pinnedSlot": null
+    },
+    {
+      "part": "책임 있는 AI/보안/설명가능성",
+      "questionEN": "How would you protect sensitive user data while building an AI model?",
+      "questionKR": "AI 모델을 만들 때 민감한 사용자 데이터를 어떻게 보호하겠습니까?",
+      "docRef": "Q039. Privacy",
+      "pinnedSlot": null
+    },
+    {
+      "part": "책임 있는 AI/보안/설명가능성",
+      "questionEN": "What security risks are unique to LLM or AI applications?",
+      "questionKR": "LLM 또는 AI 애플리케이션에 특화된 보안 위험은 무엇인가요?",
+      "docRef": "Q040. Security",
+      "pinnedSlot": null
+    },
+    {
+      "part": "책임 있는 AI/보안/설명가능성",
+      "questionEN": "What documentation or review process should exist before an AI system is released?",
+      "questionKR": "AI 시스템 출시 전에 어떤 문서화나 검토 프로세스가 필요하다고 보나요?",
+      "docRef": "Q041. Governance",
+      "pinnedSlot": null
+    },
+    {
+      "part": "제품 사고/협업",
+      "questionEN": "How do you decide whether a business problem should be solved with AI or with a simpler rule-based approach?",
+      "questionKR": "비즈니스 문제를 AI로 풀어야 할지 단순 rule-based 방식으로 풀어야 할지 어떻게 판단하나요?",
+      "docRef": "Q042. Problem Framing",
+      "pinnedSlot": null
+    },
+    {
+      "part": "제품 사고/협업",
+      "questionEN": "How would you explain model limitations to business stakeholders?",
+      "questionKR": "모델의 한계를 비즈니스 이해관계자에게 어떻게 설명하겠습니까?",
+      "docRef": "Q043. Stakeholder Alignment",
+      "pinnedSlot": null
+    },
+    {
+      "part": "제품 사고/협업",
+      "questionEN": "Describe a time when you had to balance model performance, cost, and delivery timeline.",
+      "questionKR": "모델 성능, 비용, 납기 사이의 균형을 맞춰야 했던 경험을 설명해 주세요.",
+      "docRef": "Q044. Tradeoffs",
+      "pinnedSlot": null
+    },
+    {
+      "part": "제품 사고/협업",
+      "questionEN": "What role do data engineers, backend engineers, and product managers play in an AI project?",
+      "questionKR": "AI 프로젝트에서 데이터 엔지니어, 백엔드 엔지니어, PM은 각각 어떤 역할을 하나요?",
+      "docRef": "Q045. Team Collaboration",
+      "pinnedSlot": null
+    },
+    {
+      "part": "제품 사고/협업",
+      "questionEN": "How would you communicate experimental results when the outcome is uncertain or mixed?",
+      "questionKR": "실험 결과가 불확실하거나 혼재되어 있을 때 어떻게 커뮤니케이션하나요?",
+      "docRef": "Q046. Communication",
+      "pinnedSlot": null
+    },
+    {
+      "part": "제품 사고/협업",
+      "questionEN": "How do you connect model metrics to real business outcomes?",
+      "questionKR": "모델 지표를 실제 비즈니스 성과와 어떻게 연결하나요?",
+      "docRef": "Q047. Business Impact",
+      "pinnedSlot": null
+    },
+    {
+      "part": "프로젝트 심화/문제해결",
+      "questionEN": "Walk me through an AI project you completed from problem definition to deployment or evaluation.",
+      "questionKR": "문제 정의부터 배포 또는 평가까지 완료한 AI 프로젝트를 단계별로 설명해 주세요.",
+      "docRef": "Q048. End-to-End Project",
+      "pinnedSlot": null
+    },
+    {
+      "part": "프로젝트 심화/문제해결",
+      "questionEN": "What was the hardest technical challenge in your AI project, and how did you solve it?",
+      "questionKR": "AI 프로젝트에서 가장 어려웠던 기술적 문제는 무엇이었고 어떻게 해결했나요?",
+      "docRef": "Q049. Technical Challenge",
+      "pinnedSlot": null
+    },
+    {
+      "part": "프로젝트 심화/문제해결",
+      "questionEN": "Tell me about a model or experiment that failed. What did you learn?",
+      "questionKR": "실패했던 모델이나 실험에 대해 말해 주세요. 무엇을 배웠나요?",
+      "docRef": "Q050. Failure Case",
+      "pinnedSlot": null
+    },
+    {
+      "part": "프로젝트 심화/문제해결",
+      "questionEN": "How do you debug a model when training metrics look good but real-world results are poor?",
+      "questionKR": "학습 지표는 좋은데 실제 결과가 나쁠 때 모델을 어떻게 debugging하나요?",
+      "docRef": "Q051. Debugging",
+      "pinnedSlot": null
+    },
+    {
+      "part": "프로젝트 심화/문제해결",
+      "questionEN": "How would your AI system design change if traffic increased by ten times?",
+      "questionKR": "트래픽이 10배 증가한다면 AI 시스템 설계를 어떻게 바꾸겠습니까?",
+      "docRef": "Q052. Scalability",
+      "pinnedSlot": null
+    },
+    {
+      "part": "프로젝트 심화/문제해결",
+      "questionEN": "If you had one more month to improve your AI project, what would you prioritize and why?",
+      "questionKR": "AI 프로젝트를 개선할 시간이 한 달 더 있다면 무엇을 우선순위로 두고 왜 그렇게 하겠습니까?",
+      "docRef": "Q053. Improvement",
+      "pinnedSlot": null
+    },
+    {
+      "part": "프로젝트 심화/문제해결",
+      "questionEN": "What AI topic are you currently learning, and how would you apply it to a real project?",
+      "questionKR": "현재 배우고 있는 AI 주제는 무엇이며 실제 프로젝트에 어떻게 적용하겠습니까?",
+      "docRef": "Q054. Learning",
+      "pinnedSlot": null
+    }
+  ],
+  "interviewCount": 3,
+  "maxFollowupsPerInterview": 5
+}

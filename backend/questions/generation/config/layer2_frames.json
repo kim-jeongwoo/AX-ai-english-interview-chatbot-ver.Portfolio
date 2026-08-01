@@ -1,0 +1,36 @@
+{
+  "frames": {
+    "narrative": {
+      "name_ko": "경험 서술형",
+      "template_en": "{opening_marker}reflecting on your experience with {concept}, how did {axis_a} influence the way you {level_verb} {axis_b}?{level_clause}",
+      "template_ko": "{concept} 경험을 돌이켜볼 때, {axis_a}{axis_a_particle} {axis_b} 처리에 어떤 영향을 미쳤습니까?"
+    },
+    "hypothetical": {
+      "name_ko": "가정 상황형",
+      "template_en": "{opening_marker}suppose {axis_a} became a critical constraint in a {concept} initiative — how would that change the way you {level_verb} {axis_b}?{level_clause}",
+      "template_ko": "{concept} 프로젝트에서 {axis_a}{axis_a_particle} 중요한 제약이 된다면, {axis_b} 대응 방식이 어떻게 바뀌겠습니까?"
+    },
+    "comparative": {
+      "name_ko": "비교형",
+      "template_en": "{opening_marker}how does the way you {level_verb} {axis_b} change when the primary concern is {axis_a}, compared to other factors within {concept}?{level_clause}",
+      "template_ko": "{concept} 안에서 {axis_a}{axis_a_particle} 주요 고려사항일 때와 그렇지 않을 때, {axis_b} 처리 방식이 어떻게 달라집니까?"
+    },
+    "cause_effect": {
+      "name_ko": "원인-결과형",
+      "template_en": "{opening_marker}if {axis_a} were neglected in a {concept} initiative, what consequences would you expect when you try to {level_verb} {axis_b}?{level_clause}",
+      "template_ko": "{concept}에서 {axis_a}{axis_a_particle} 소홀히 다뤄진다면, {axis_b}에 어떤 결과가 예상됩니까?"
+    },
+    "prioritization": {
+      "name_ko": "우선순위 판단형",
+      "template_en": "{opening_marker}when balancing priorities within {concept}, how would you decide whether {axis_a} or your ability to {level_verb} {axis_b} deserves more attention?{level_clause}",
+      "template_ko": "{concept}의 우선순위를 조율할 때, {axis_a}{axis_a_particle}과 {axis_b} 중 어디에 더 집중해야 한다고 판단하십니까?"
+    }
+  },
+  "frame_order": [
+    "narrative",
+    "hypothetical",
+    "comparative",
+    "cause_effect",
+    "prioritization"
+  ]
+}

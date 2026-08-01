@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+openai>=1.0.0
+sqlalchemy
+greenlet
+aiosqlite
+bcrypt
+python-jose[cryptography]
+faster-whisper
+spacy
+nltk
+deepface
+easyocr
+opencv-python
+tf-keras

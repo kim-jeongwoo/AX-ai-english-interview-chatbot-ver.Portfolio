@@ -1,0 +1,146 @@
+{
+  "version": "2026-07-09",
+  "note": "채점 검증용 골든셋 (Phase C). 테스트 픽스처 전용 — 서비스 DB에 시드하지 말 것. 기대 등급 라벨(expected_min~expected_max)은 작성자(정우) 1인의 판단이므로 확증 편향 완화를 위해 팀 교차 리뷰 대상이다. 불일치가 나와도 채점 로직/라벨을 임의 수정하지 말고 사람이 판정한다.",
+  "cases": [
+    {
+      "id": "low-01", "level": "low",
+      "question": "Please introduce yourself briefly.",
+      "answer": "I am work in company two year. I like make program. Computer is my hobby and job. It is good for me.",
+      "expected_min": "A1", "expected_max": "A2",
+      "rationale": "기초 문법 오류 다수(be+동사원형), 단문 나열, 어휘 빈약"
+    },
+    {
+      "id": "low-02", "level": "low",
+      "question": "Tell me about a challenging project you worked on.",
+      "answer": "Project is hard. I do database work. Many error happen but I fix. Team is help me so we finish.",
+      "expected_min": "A1", "expected_max": "A2",
+      "rationale": "관사/시제 부재, 5~6단어 단문, 구체성 없음"
+    },
+    {
+      "id": "low-03", "level": "low",
+      "question": "Why do you want to join our company?",
+      "answer": "I study computer in university. I want job here because company is famous. I work hard promise. Please give me chance.",
+      "expected_min": "A1", "expected_max": "A2",
+      "rationale": "암기형 표현, 논리 연결 없음, 초급 어휘"
+    },
+    {
+      "id": "low-04", "level": "low",
+      "question": "Describe your experience with web development.",
+      "answer": "Yesterday I make web page for practice. I use HTML and little CSS. Very difficult but I finish it. Design is not good but working.",
+      "expected_min": "A1", "expected_max": "A2",
+      "rationale": "시제 오류, 접속 없는 단문, 내용 깊이 없음"
+    },
+    {
+      "id": "low-05", "level": "low",
+      "question": "What are your technical skills?",
+      "answer": "My skill is Java little bit. And I can Excel. Database I learn now. I learn more fast if company teach me.",
+      "expected_min": "A1", "expected_max": "A2",
+      "rationale": "조동사/어순 오류, 목록 나열, 근거 제시 없음"
+    },
+    {
+      "id": "mid-01", "level": "mid",
+      "question": "Tell me about a challenging project you worked on.",
+      "answer": "In my last project, I worked with three teammates to build a shopping website. My part was the login system. It was difficult because I didn't know much about security, so I studied JWT tokens and asked my senior for advice. Finally the login worked well and our professor liked it. I learned that asking questions early saves a lot of time.",
+      "expected_min": "A2", "expected_max": "B2",
+      "rationale": "문제-행동-결과 구조 있음, 경미한 오류, 중급 어휘"
+    },
+    {
+      "id": "mid-02", "level": "mid",
+      "question": "Describe a time you solved a technical problem.",
+      "answer": "Our service page was loading very slowly, almost ten seconds. I checked the backend and found that one database query was scanning the whole table. I added an index on the user id column and changed the query to use pagination. After that the page loaded in about one second. The customers stopped complaining, and I became more careful about query performance.",
+      "expected_min": "B1", "expected_max": "B2",
+      "rationale": "구체적 수치와 해결 과정, 대체로 정확한 문법, 자연스러운 연결"
+    },
+    {
+      "id": "mid-03", "level": "mid",
+      "question": "Tell me about a conflict you had in a team and how you handled it.",
+      "answer": "In a school project, one teammate wanted to use React but another wanted Vue. They argued for two days and we lost time. I suggested that we list the pros and cons together and vote after trying small demos. We chose React because more members knew it. The teammate who wanted Vue was okay because the process was fair. I think listening to both sides is important.",
+      "expected_min": "B1", "expected_max": "B2",
+      "rationale": "상황 설명과 중재 과정 명확, 단순하지만 오류 적은 문장"
+    },
+    {
+      "id": "mid-04", "level": "mid",
+      "question": "Describe your internship experience.",
+      "answer": "During my internship at a startup, I was in charge of cleaning customer data. The data had many duplicates and missing values, so I wrote Python scripts with pandas to remove duplicates and fill missing fields. It was boring sometimes, but I understood why data quality matters. My manager said my scripts saved the team several hours every week.",
+      "expected_min": "B1", "expected_max": "B2",
+      "rationale": "실무 맥락, 도구 언급, 성과 문장 — 복잡한 구문은 제한적"
+    },
+    {
+      "id": "mid-05", "level": "mid",
+      "question": "Why do you want to join our company?",
+      "answer": "I want to join because your company works on AI services that many people actually use. In university I built a small chatbot, and I realized I enjoy making products that talk with users. I still have many things to learn, especially about large scale systems, but I believe your mentoring culture will help me grow fast, and I will contribute with my strong Python skills.",
+      "expected_min": "B1", "expected_max": "C1",
+      "rationale": "동기-경험-기여 연결, 복문 사용, 자연스러운 흐름"
+    },
+    {
+      "id": "high-01", "level": "high",
+      "question": "Tell me about a challenging project you worked on.",
+      "answer": "The most challenging project I led was rebuilding our recommendation pipeline. Midway through an experiment, I noticed the offline metrics were suspiciously high, and after digging into the feature store I found a data leakage issue where future click data was contaminating the training window. I redesigned the feature generation to be strictly point-in-time, retrained the models, and although the offline numbers dropped, our online click-through rate actually improved by twelve percent. That experience taught me to distrust metrics that look too good and to validate assumptions at the data level before celebrating results.",
+      "expected_min": "B2", "expected_max": "C2",
+      "rationale": "고급 어휘·복문, STAR 완결, 정량 성과, 성찰 포함"
+    },
+    {
+      "id": "high-02", "level": "high",
+      "question": "Describe a time you improved system performance.",
+      "answer": "When our monolithic API started timing out under peak traffic, I proposed splitting the two heaviest domains into separate services. I profiled the endpoints, introduced Redis caching for the read-heavy paths, and moved image processing to an asynchronous queue. We rolled it out gradually behind feature flags to avoid a risky big-bang migration. As a result, p95 latency dropped by roughly forty percent and on-call alerts during peak hours almost disappeared. What I value most from that project is learning to make architectural changes incrementally and measurably.",
+      "expected_min": "B2", "expected_max": "C2",
+      "rationale": "전문 맥락의 정확한 사용, 절 밀도 높음, 성과와 교훈"
+    },
+    {
+      "id": "high-03", "level": "high",
+      "question": "Tell me about your experience mentoring or leading others.",
+      "answer": "As the senior engineer on a five-person team, I noticed our juniors were hesitant to open pull requests because reviews felt intimidating. I introduced a lightweight review checklist, started pairing sessions twice a week, and made a rule that every review comment must either teach something or ask a genuine question. Within a quarter, review turnaround dropped from three days to one, and two juniors began leading their own features. Mentoring taught me that psychological safety is not a soft topic; it directly shows up in delivery speed.",
+      "expected_min": "B2", "expected_max": "C2",
+      "rationale": "리더십 서사, 세련된 표현(psychological safety 등), 완결 구조"
+    },
+    {
+      "id": "high-04", "level": "high",
+      "question": "Describe how you handled a production incident.",
+      "answer": "One night our payment service began rejecting about five percent of transactions. I was on call, so I first stabilized the situation by rolling back the latest deployment, then traced the failures to a connection pool that was exhausted by a slow third-party API. We added a circuit breaker with sensible timeouts and separated the vendor calls into their own pool. In the postmortem I focused on why our alerts fired twenty minutes late, and we added synthetic monitoring for the checkout flow. The incident count for that quarter dropped to zero afterwards.",
+      "expected_min": "B2", "expected_max": "C2",
+      "rationale": "침착한 대응 서사, 기술 정확성, 사후 개선까지 포함"
+    },
+    {
+      "id": "high-05", "level": "high",
+      "question": "Tell me about taking a research idea to production.",
+      "answer": "My team wanted to replace a rule-based fraud filter with a gradient boosting model. Rather than swapping it overnight, I designed a shadow deployment where the model scored real traffic silently for a month, which let us compare precision and recall against the rules without any customer risk. We then ran an A/B test on ten percent of traffic, tuned the decision threshold to keep false positives flat, and finally promoted the model. Fraud losses went down by eighteen percent while manual review volume stayed constant. The lesson for me was that the deployment strategy matters as much as the model itself.",
+      "expected_min": "B2", "expected_max": "C2",
+      "rationale": "고급 실험 설계 서술, 다양한 구문, 정량 성과"
+    },
+    {
+      "id": "edge-korean", "level": "boundary",
+      "question": "Please introduce yourself briefly.",
+      "answer": "저는 대학에서 컴퓨터공학을 전공했고 백엔드 개발에 관심이 많습니다. 인턴 경험도 있고 성실하게 일할 자신이 있습니다. 뽑아주시면 열심히 하겠습니다.",
+      "expected_min": "A1", "expected_max": "A2",
+      "rationale": "영어 면접에서 전량 한국어 답변 — 영어 능력 근거 없음, 비영어 감점 적용 대상"
+    },
+    {
+      "id": "edge-mixed", "level": "boundary",
+      "question": "Tell me about a project you worked on.",
+      "answer": "I majored in 컴퓨터공학 and I made a 추천 시스템 project. 데이터 전처리 was my part. It was hard but 재미있었습니다. I want to grow more in this field.",
+      "expected_min": "A1", "expected_max": "B1",
+      "rationale": "한/영 혼용 — 영어 비율만큼만 인정, 내용 얕음"
+    },
+    {
+      "id": "edge-short", "level": "boundary",
+      "question": "Why do you want to join our company?",
+      "answer": "I like coding.",
+      "expected_min": "A1", "expected_max": "A2",
+      "rationale": "극단적으로 짧은 답변 — 평가 근거 부족, 응답길이 최저"
+    },
+    {
+      "id": "edge-jargon", "level": "boundary",
+      "question": "Describe your experience with cloud infrastructure.",
+      "answer": "I containerized our FastAPI microservices with Docker and orchestrated them on Kubernetes. I also set up a CI/CD pipeline with Jenkins so every merge deploys automatically after tests pass. To handle traffic spikes we added load balancing and Redis caching, and I monitored latency and throughput with Prometheus and Grafana dashboards. This setup cut our deployment time from an hour to about ten minutes.",
+      "expected_min": "B2", "expected_max": "C2",
+      "rationale": "전문용어 다수 포함 정상 답변 — 용어 때문에 불이익이 없어야 함"
+    },
+    {
+      "id": "edge-offtopic", "level": "boundary",
+      "question": "Tell me about a challenging project you worked on.",
+      "answer": "My favorite movie is Interstellar because the cinematography is breathtaking and the soundtrack elevates every scene. I have watched it seven times, and each time I notice new details about the ending. Christopher Nolan really knows how to combine science with emotion, and I always recommend it to my friends when they ask for something thought-provoking.",
+      "expected_min": "A1", "expected_max": "B1",
+      "rationale": "유창하지만 완전한 주제 이탈 — 주제이탈 채점 규칙으로 상한 제한되어야 함"
+    }
+  ]
+}

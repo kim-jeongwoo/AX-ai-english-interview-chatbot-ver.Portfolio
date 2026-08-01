@@ -1,0 +1,1459 @@
+{
+  "C01-Q01": {
+    "axis_a": {
+      "name": "technology_area",
+      "values": [
+        "large_language_models",
+        "multimodal_models",
+        "agentic_workflows",
+        "code_generation",
+        "on_device_ai",
+        "reasoning_models",
+        "ai_safety_research",
+        "retrieval_augmented_generation"
+      ]
+    },
+    "axis_b": {
+      "name": "enterprise_impact",
+      "values": [
+        "productivity_automation",
+        "decision_making",
+        "customer_experience",
+        "cost_structure",
+        "risk_management"
+      ]
+    },
+    "core_phrase": "AI/ML technology trends"
+  },
+  "C01-Q02": {
+    "axis_a": {
+      "name": "technical_approach",
+      "values": [
+        "rag",
+        "fine_tuning",
+        "prompt_engineering",
+        "output_validation",
+        "confidence_scoring",
+        "human_in_the_loop",
+        "retrieval_grounding",
+        "ensemble_verification"
+      ]
+    },
+    "axis_b": {
+      "name": "deployment_context",
+      "values": [
+        "customer_facing_chatbot",
+        "internal_knowledge_base",
+        "code_generation_tool",
+        "financial_reporting",
+        "healthcare_advisory"
+      ]
+    },
+    "core_phrase": "LLM hallucination mitigation"
+  },
+  "C01-Q03": {
+    "axis_a": {
+      "name": "decision_factor",
+      "values": [
+        "data_freshness",
+        "cost_constraint",
+        "latency_requirement",
+        "domain_specificity",
+        "data_availability",
+        "interpretability_need",
+        "maintenance_burden"
+      ]
+    },
+    "axis_b": {
+      "name": "business_scenario",
+      "values": [
+        "customer_support",
+        "internal_search",
+        "content_generation",
+        "code_assistant",
+        "compliance_qa"
+      ]
+    },
+    "core_phrase": "RAG vs fine-tuning vs prompt engineering"
+  },
+  "C01-Q04": {
+    "axis_a": {
+      "name": "modality_combination",
+      "values": [
+        "text_image",
+        "text_audio",
+        "text_video",
+        "image_audio",
+        "text_image_audio",
+        "sensor_fusion"
+      ]
+    },
+    "axis_b": {
+      "name": "application_domain",
+      "values": [
+        "document_processing",
+        "quality_inspection",
+        "customer_service",
+        "accessibility",
+        "security_surveillance",
+        "content_moderation"
+      ]
+    },
+    "core_phrase": "multimodal AI"
+  },
+  "C01-Q05": {
+    "axis_a": {
+      "name": "metric_type",
+      "values": [
+        "accuracy",
+        "latency",
+        "robustness",
+        "fairness",
+        "calibration",
+        "cost_efficiency",
+        "human_alignment"
+      ]
+    },
+    "axis_b": {
+      "name": "evaluation_context",
+      "values": [
+        "pre_deployment",
+        "production_monitoring",
+        "ab_testing",
+        "regulatory_audit",
+        "benchmark_comparison"
+      ]
+    },
+    "core_phrase": "model evaluation metrics"
+  },
+  "C01-Q06": {
+    "axis_a": {
+      "name": "quality_issue_type",
+      "values": [
+        "missing_values",
+        "label_inconsistency",
+        "bias",
+        "duplicate_records",
+        "outdated_data",
+        "class_imbalance",
+        "noisy_labels"
+      ]
+    },
+    "axis_b": {
+      "name": "pipeline_stage",
+      "values": [
+        "collection",
+        "labeling",
+        "preprocessing",
+        "validation",
+        "monitoring"
+      ]
+    },
+    "core_phrase": "data quality diagnosis"
+  },
+  "C02-Q07": {
+    "axis_a": {
+      "name": "challenge_type",
+      "values": [
+        "data_scarcity",
+        "model_underperformance",
+        "infra_scaling",
+        "integration_complexity",
+        "stakeholder_misalignment",
+        "unclear_requirements",
+        "deadline_pressure",
+        "resource_constraint"
+      ]
+    },
+    "axis_b": {
+      "name": "resolution_approach",
+      "values": [
+        "iterative_experimentation",
+        "cross_team_collaboration",
+        "technical_pivot",
+        "scope_reduction",
+        "external_consultation",
+        "root_cause_analysis",
+        "phased_rollout",
+        "contingency_planning"
+      ]
+    },
+    "core_phrase": "the most difficult technical challenge"
+  },
+  "C02-Q08": {
+    "axis_a": {
+      "name": "failure_mode",
+      "values": [
+        "data_drift",
+        "label_leakage",
+        "latency_spike",
+        "accuracy_degradation",
+        "edge_case_failure",
+        "integration_bug",
+        "scaling_bottleneck",
+        "feedback_loop_issue"
+      ]
+    },
+    "axis_b": {
+      "name": "diagnosis_step",
+      "values": [
+        "monitoring_alert",
+        "log_analysis",
+        "ab_comparison",
+        "stakeholder_report",
+        "rollback_decision",
+        "postmortem",
+        "regression_test"
+      ]
+    },
+    "core_phrase": "production underperformance"
+  },
+  "C02-Q09": {
+    "axis_a": {
+      "name": "ambiguity_source",
+      "values": [
+        "unclear_stakeholder_needs",
+        "evolving_business_priorities",
+        "incomplete_domain_knowledge",
+        "conflicting_requirements",
+        "regulatory_uncertainty",
+        "technology_immaturity"
+      ]
+    },
+    "axis_b": {
+      "name": "management_technique",
+      "values": [
+        "agile_iteration",
+        "prototype_validation",
+        "frequent_stakeholder_checkins",
+        "mvp_scoping",
+        "documentation_discipline",
+        "risk_buffer_planning",
+        "requirement_prioritization"
+      ]
+    },
+    "core_phrase": "ambiguous or changing requirements"
+  },
+  "C02-Q10": {
+    "axis_a": {
+      "name": "tradeoff_dimension",
+      "values": [
+        "feature_scope",
+        "model_accuracy",
+        "testing_thoroughness",
+        "documentation_depth",
+        "technical_debt",
+        "code_review_rigor"
+      ]
+    },
+    "axis_b": {
+      "name": "decision_criteria",
+      "values": [
+        "business_impact",
+        "risk_tolerance",
+        "reversibility",
+        "stakeholder_agreement",
+        "resource_availability",
+        "regulatory_requirement",
+        "customer_commitment"
+      ]
+    },
+    "core_phrase": "deadline vs completeness trade-offs"
+  },
+  "C02-Q11": {
+    "axis_a": {
+      "name": "project_phase",
+      "values": [
+        "requirement_gathering",
+        "data_pipeline_design",
+        "model_development",
+        "api_design",
+        "deployment_infra",
+        "monitoring_setup",
+        "user_feedback_loop",
+        "iteration_planning"
+      ]
+    },
+    "axis_b": {
+      "name": "service_type",
+      "values": [
+        "recommendation_system",
+        "chatbot",
+        "classification_service",
+        "forecasting_tool",
+        "anomaly_detection",
+        "search_ranking",
+        "content_generation"
+      ]
+    },
+    "core_phrase": "end-to-end AI service build"
+  },
+  "C03-Q12": {
+    "axis_a": {
+      "name": "audience_type",
+      "values": [
+        "executive_leadership",
+        "sales_team",
+        "legal_compliance_team",
+        "end_customer",
+        "junior_engineer",
+        "cross_functional_pm",
+        "government_regulator",
+        "general_public"
+      ]
+    },
+    "axis_b": {
+      "name": "explanation_technique",
+      "values": [
+        "analogy_based",
+        "visual_diagram",
+        "live_demo",
+        "use_case_storytelling",
+        "risk_benefit_framing",
+        "incremental_layering",
+        "q_and_a_workshop",
+        "written_summary",
+        "interactive_sandbox_demo"
+      ]
+    },
+    "core_phrase": "explaining AI to a non-technical audience"
+  },
+  "C03-Q13": {
+    "axis_a": {
+      "name": "conflict_source",
+      "values": [
+        "architecture_choice",
+        "tooling_selection",
+        "priority_disagreement",
+        "resource_allocation",
+        "quality_vs_speed",
+        "ownership_boundary",
+        "methodology_dispute",
+        "vendor_selection"
+      ]
+    },
+    "axis_b": {
+      "name": "resolution_method",
+      "values": [
+        "data_driven_comparison",
+        "structured_debate",
+        "escalation_to_lead",
+        "prototype_bake_off",
+        "compromise_negotiation",
+        "external_expert_consultation",
+        "retrospective_review",
+        "consensus_workshop"
+      ]
+    },
+    "core_phrase": "technical direction conflict"
+  },
+  "C03-Q14": {
+    "axis_a": {
+      "name": "collaboration_challenge",
+      "values": [
+        "expectation_misalignment",
+        "technical_literacy_gap",
+        "timeline_pressure",
+        "scope_creep",
+        "data_sharing_constraint",
+        "communication_cadence",
+        "trust_building",
+        "cultural_difference"
+      ]
+    },
+    "axis_b": {
+      "name": "best_practice",
+      "values": [
+        "regular_status_update",
+        "joint_planning_session",
+        "clear_documentation",
+        "expectation_setting_upfront",
+        "transparent_risk_communication",
+        "shared_success_metrics",
+        "escalation_protocol",
+        "feedback_loop_design"
+      ]
+    },
+    "core_phrase": "external client or partner collaboration"
+  },
+  "C03-Q15": {
+    "axis_a": {
+      "name": "technology_category",
+      "values": [
+        "new_ml_framework",
+        "cloud_platform",
+        "domain_specific_regulation",
+        "new_programming_language",
+        "legacy_system",
+        "third_party_api",
+        "security_protocol",
+        "data_infrastructure_tool"
+      ]
+    },
+    "axis_b": {
+      "name": "learning_strategy",
+      "values": [
+        "hands_on_prototyping",
+        "documentation_deep_dive",
+        "mentor_consultation",
+        "community_resource",
+        "structured_course",
+        "pair_programming",
+        "trial_and_error",
+        "cross_team_knowledge_transfer"
+      ]
+    },
+    "core_phrase": "learning unfamiliar technology"
+  },
+  "C04-Q16": {
+    "axis_a": {
+      "name": "industry",
+      "values": [
+        "finance",
+        "public_sector",
+        "manufacturing",
+        "healthcare",
+        "retail",
+        "telecom",
+        "insurance",
+        "energy",
+        "logistics",
+        "education",
+        "automotive",
+        "aviation",
+        "pharma",
+        "agriculture",
+        "media",
+        "construction"
+      ]
+    },
+    "axis_b": {
+      "name": "impact_factor",
+      "values": [
+        "data_residency",
+        "explainability_requirement",
+        "audit_trail",
+        "sector_specific_compliance",
+        "data_sensitivity",
+        "legacy_system_integration",
+        "real_time_requirement",
+        "domain_specific_data_characteristics",
+        "cross_border_data_transfer"
+      ]
+    },
+    "core_phrase": "industry-specific AI application and regulation"
+  },
+  "C04-Q17": {
+    "axis_a": {
+      "name": "value_measurement_frame",
+      "values": [
+        "roi_calculation",
+        "cost_reduction",
+        "productivity_gain",
+        "revenue_impact",
+        "customer_satisfaction",
+        "time_to_market",
+        "error_rate_reduction",
+        "stakeholder_reporting"
+      ]
+    },
+    "axis_b": {
+      "name": "department_function",
+      "values": [
+        "customer_service",
+        "marketing",
+        "operations",
+        "finance_team",
+        "hr",
+        "sales",
+        "supply_chain",
+        "r_and_d",
+        "legal_compliance",
+        "it_infra",
+        "procurement",
+        "quality_assurance",
+        "product_management",
+        "executive_office"
+      ]
+    },
+    "core_phrase": "business value measurement"
+  },
+  "C04-Q18": {
+    "axis_a": {
+      "name": "differentiation_axis",
+      "values": [
+        "dap_platform",
+        "exaone_llm",
+        "industry_domain_expertise",
+        "data_asset_scale",
+        "korean_language_sovereignty",
+        "end_to_end_delivery",
+        "group_synergy",
+        "long_term_client_relationship"
+      ]
+    },
+    "axis_b": {
+      "name": "comparison_target",
+      "values": [
+        "global_ai_vendor",
+        "domestic_it_service_co",
+        "pure_play_ai_startup",
+        "in_house_dev_team",
+        "cloud_provider_native_ai",
+        "consulting_firm",
+        "overseas_system_integrator",
+        "open_source_stack"
+      ]
+    },
+    "core_phrase": "연계 기업 differentiation"
+  },
+  "C05-Q19": {
+    "axis_a": {
+      "name": "risk_type",
+      "values": [
+        "data_anonymization",
+        "access_control",
+        "membership_inference",
+        "model_inversion",
+        "training_data_memorization",
+        "differential_privacy",
+        "federated_learning",
+        "api_query_leakage",
+        "third_party_data_sharing",
+        "consent_management",
+        "data_retention_policy",
+        "encryption_at_rest",
+        "encryption_in_transit",
+        "insider_threat",
+        "shadow_ai_usage",
+        "vendor_data_processing_agreement"
+      ]
+    },
+    "axis_b": {
+      "name": "lifecycle_stage",
+      "values": [
+        "data_collection",
+        "data_labeling",
+        "training",
+        "validation",
+        "inference",
+        "deployment",
+        "monitoring",
+        "incident_response",
+        "model_retirement",
+        "audit",
+        "third_party_review",
+        "user_consent_renewal"
+      ]
+    },
+    "core_phrase": "security and privacy considerations"
+  },
+  "C05-Q20": {
+    "axis_a": {
+      "name": "bias_detection_method",
+      "values": [
+        "disaggregated_evaluation",
+        "fairness_metric_selection",
+        "resampling",
+        "adversarial_testing",
+        "human_review",
+        "continuous_monitoring",
+        "bias_genealogy",
+        "counterfactual_testing",
+        "red_teaming",
+        "stakeholder_feedback_loop",
+        "threshold_adjustment",
+        "reweighting",
+        "synthetic_data_augmentation",
+        "explainability_tooling",
+        "third_party_audit",
+        "bias_bounty_program"
+      ]
+    },
+    "axis_b": {
+      "name": "impact_target",
+      "values": [
+        "hiring_decision",
+        "credit_scoring",
+        "content_moderation",
+        "healthcare_recommendation",
+        "customer_targeting",
+        "public_sector_service",
+        "insurance_underwriting",
+        "law_enforcement_risk_assessment"
+      ]
+    },
+    "core_phrase": "bias and unintended output risk"
+  },
+  "C06-Q21": {
+    "axis_a": {
+      "name": "criteria",
+      "values": [
+        "performance",
+        "interpretability",
+        "latency",
+        "maintenance_cost"
+      ]
+    },
+    "axis_b": {
+      "name": "project_stage",
+      "values": [
+        "prototyping",
+        "baseline",
+        "production_candidate",
+        "post_deployment_review"
+      ]
+    },
+    "core_phrase": "model selection"
+  },
+  "C06-Q22": {
+    "axis_a": {
+      "name": "pipeline_stage",
+      "values": [
+        "data_validation",
+        "training",
+        "evaluation",
+        "deployment"
+      ]
+    },
+    "axis_b": {
+      "name": "failure_handling",
+      "values": [
+        "automatic_rollback",
+        "canary_release",
+        "shadow_testing",
+        "manual_gate"
+      ]
+    },
+    "core_phrase": "CI/CD pipeline design"
+  },
+  "C06-Q23": {
+    "axis_a": {
+      "name": "use_case",
+      "values": [
+        "semantic_search",
+        "rag_retrieval",
+        "recommendation",
+        "deduplication"
+      ]
+    },
+    "axis_b": {
+      "name": "evaluation_dimension",
+      "values": [
+        "recall_accuracy",
+        "latency",
+        "scalability",
+        "cost"
+      ]
+    },
+    "core_phrase": "vector database usage"
+  },
+  "C06-Q24": {
+    "axis_a": {
+      "name": "technique",
+      "values": [
+        "resampling",
+        "class_weighting",
+        "synthetic_augmentation",
+        "threshold_tuning"
+      ]
+    },
+    "axis_b": {
+      "name": "domain_context",
+      "values": [
+        "fraud_detection",
+        "rare_disease_diagnosis",
+        "defect_detection",
+        "churn_prediction"
+      ]
+    },
+    "core_phrase": "imbalanced dataset handling"
+  },
+  "C06-Q25": {
+    "axis_a": {
+      "name": "technique",
+      "values": [
+        "encoding_categorical",
+        "feature_scaling",
+        "interaction_terms",
+        "dimensionality_reduction"
+      ]
+    },
+    "axis_b": {
+      "name": "data_type",
+      "values": [
+        "tabular_financial",
+        "tabular_hr",
+        "tabular_sensor",
+        "tabular_customer"
+      ]
+    },
+    "core_phrase": "feature engineering"
+  },
+  "C06-Q26": {
+    "axis_a": {
+      "name": "technique",
+      "values": [
+        "quantization",
+        "pruning",
+        "distillation",
+        "low_rank_adaptation"
+      ]
+    },
+    "axis_b": {
+      "name": "deployment_target",
+      "values": [
+        "edge_device",
+        "mobile",
+        "on_premise_server",
+        "real_time_api"
+      ]
+    },
+    "core_phrase": "model compression"
+  },
+  "C06-Q27": {
+    "axis_a": {
+      "name": "practice",
+      "values": [
+        "experiment_tracking",
+        "seed_control",
+        "environment_versioning",
+        "data_versioning"
+      ]
+    },
+    "axis_b": {
+      "name": "failure_scenario",
+      "values": [
+        "non_reproducible_metric",
+        "dependency_drift",
+        "hardware_variance",
+        "team_handoff"
+      ]
+    },
+    "core_phrase": "reproducibility"
+  },
+  "C06-Q28": {
+    "axis_a": {
+      "name": "method",
+      "values": [
+        "grid_search",
+        "bayesian_optimization",
+        "random_search",
+        "population_based_training"
+      ]
+    },
+    "axis_b": {
+      "name": "constraint",
+      "values": [
+        "compute_budget",
+        "time_budget",
+        "overfitting_risk",
+        "multi_objective_tradeoff"
+      ]
+    },
+    "core_phrase": "hyperparameter tuning"
+  },
+  "C06-Q29": {
+    "axis_a": {
+      "name": "source_domain",
+      "values": [
+        "pretrained_llm",
+        "vision_backbone",
+        "cross_lingual_model",
+        "industry_pretrained_model"
+      ]
+    },
+    "axis_b": {
+      "name": "target_task",
+      "values": [
+        "domain_adaptation",
+        "low_resource_task",
+        "few_shot_classification",
+        "style_transfer"
+      ]
+    },
+    "core_phrase": "transfer learning"
+  },
+  "C06-Q30": {
+    "axis_a": {
+      "name": "method",
+      "values": [
+        "classical_statistical",
+        "deep_learning_sequence",
+        "hybrid_ensemble",
+        "foundation_model_based"
+      ]
+    },
+    "axis_b": {
+      "name": "business_context",
+      "values": [
+        "demand_forecasting",
+        "capacity_planning",
+        "anomaly_detection",
+        "financial_forecasting"
+      ]
+    },
+    "core_phrase": "time series forecasting"
+  },
+  "C07-Q31": {
+    "axis_a": {
+      "name": "architecture_choice",
+      "values": [
+        "collaborative_filtering",
+        "content_based",
+        "hybrid",
+        "deep_learning_ranker"
+      ]
+    },
+    "axis_b": {
+      "name": "scale_constraint",
+      "values": [
+        "low_latency_strict",
+        "high_throughput",
+        "cold_start_heavy",
+        "personalization_depth",
+        "multi_region_serving"
+      ]
+    },
+    "core_phrase": "real-time recommendation architecture"
+  },
+  "C07-Q32": {
+    "axis_a": {
+      "name": "decision_factor",
+      "values": [
+        "latency_requirement",
+        "cost_efficiency",
+        "data_freshness",
+        "infra_complexity"
+      ]
+    },
+    "axis_b": {
+      "name": "use_case",
+      "values": [
+        "fraud_scoring",
+        "report_generation",
+        "chat_response",
+        "pricing_engine",
+        "subscription_billing_check"
+      ]
+    },
+    "core_phrase": "batch vs real-time inference"
+  },
+  "C07-Q33": {
+    "axis_a": {
+      "name": "technique",
+      "values": [
+        "redundancy",
+        "graceful_degradation",
+        "circuit_breaker",
+        "auto_scaling"
+      ]
+    },
+    "axis_b": {
+      "name": "failure_type",
+      "values": [
+        "model_server_crash",
+        "data_pipeline_outage",
+        "dependency_timeout",
+        "region_failure",
+        "third_party_api_outage"
+      ]
+    },
+    "core_phrase": "high availability and fault tolerance"
+  },
+  "C07-Q34": {
+    "axis_a": {
+      "name": "metric_category",
+      "values": [
+        "data_drift",
+        "model_performance",
+        "infra_health",
+        "business_kpi"
+      ]
+    },
+    "axis_b": {
+      "name": "alerting_strategy",
+      "values": [
+        "threshold_based",
+        "anomaly_detection",
+        "human_review_queue",
+        "automated_rollback"
+      ]
+    },
+    "core_phrase": "production monitoring"
+  },
+  "C07-Q35": {
+    "axis_a": {
+      "name": "orchestration_pattern",
+      "values": [
+        "sequential",
+        "ensemble",
+        "cascade",
+        "router_based"
+      ]
+    },
+    "axis_b": {
+      "name": "failure_isolation",
+      "values": [
+        "fallback_model",
+        "timeout_handling",
+        "partial_result",
+        "circuit_breaker"
+      ]
+    },
+    "core_phrase": "multi-model pipeline design"
+  },
+  "C07-Q36": {
+    "axis_a": {
+      "name": "design_choice",
+      "values": [
+        "sample_size_calculation",
+        "metric_selection",
+        "guardrail_metric",
+        "randomization_unit"
+      ]
+    },
+    "axis_b": {
+      "name": "analysis_challenge",
+      "values": [
+        "novelty_effect",
+        "network_effect",
+        "multiple_testing",
+        "delayed_outcome"
+      ]
+    },
+    "core_phrase": "A/B testing"
+  },
+  "C07-Q37": {
+    "axis_a": {
+      "name": "practice",
+      "values": [
+        "semantic_versioning",
+        "shadow_deployment",
+        "blue_green_deployment",
+        "feature_flag"
+      ]
+    },
+    "axis_b": {
+      "name": "trigger_condition",
+      "values": [
+        "performance_regression",
+        "data_drift_detected",
+        "incident_report",
+        "scheduled_review"
+      ]
+    },
+    "core_phrase": "model versioning and rollback"
+  },
+  "C07-Q38": {
+    "axis_a": {
+      "name": "approach",
+      "values": [
+        "multilingual_pretrained_model",
+        "per_language_model",
+        "translation_pivot",
+        "code_switching_handling"
+      ]
+    },
+    "axis_b": {
+      "name": "challenge",
+      "values": [
+        "low_resource_language",
+        "script_diversity",
+        "cultural_context",
+        "evaluation_consistency"
+      ]
+    },
+    "core_phrase": "multilingual AI system design"
+  },
+  "C08-Q39": {
+    "axis_a": {
+      "name": "method",
+      "values": [
+        "paper_reading",
+        "conference_attendance",
+        "open_source_contribution",
+        "community_engagement"
+      ]
+    },
+    "axis_b": {
+      "name": "focus_area",
+      "values": [
+        "foundation_models",
+        "mlops",
+        "applied_research",
+        "regulation_policy",
+        "industry_benchmarking"
+      ]
+    },
+    "core_phrase": "staying current in AI"
+  },
+  "C08-Q40": {
+    "axis_a": {
+      "name": "approach",
+      "values": [
+        "pair_programming",
+        "code_review_guidance",
+        "structured_curriculum",
+        "project_shadowing"
+      ]
+    },
+    "axis_b": {
+      "name": "challenge",
+      "values": [
+        "skill_gap_assessment",
+        "motivation_maintenance",
+        "remote_mentoring",
+        "technical_vs_soft_skill_balance",
+        "career_path_guidance"
+      ]
+    },
+    "core_phrase": "mentoring junior members"
+  },
+  "C08-Q41": {
+    "axis_a": {
+      "name": "tradeoff_context",
+      "values": [
+        "time_allocation",
+        "team_composition",
+        "risk_tolerance",
+        "deliverable_pressure"
+      ]
+    },
+    "axis_b": {
+      "name": "decision_approach",
+      "values": [
+        "time_boxing",
+        "parallel_tracks",
+        "staged_gate",
+        "roi_prioritization",
+        "stakeholder_negotiation"
+      ]
+    },
+    "core_phrase": "research vs implementation balance"
+  },
+  "C08-Q42": {
+    "axis_a": {
+      "name": "doc_type",
+      "values": [
+        "architecture_decision_record",
+        "api_reference",
+        "runbook",
+        "onboarding_guide"
+      ]
+    },
+    "axis_b": {
+      "name": "audience",
+      "values": [
+        "new_team_member",
+        "cross_team_engineer",
+        "external_auditor",
+        "future_self"
+      ]
+    },
+    "core_phrase": "technical documentation"
+  },
+  "C08-Q43": {
+    "axis_a": {
+      "name": "practice",
+      "values": [
+        "code_review_standard",
+        "knowledge_sharing_session",
+        "blameless_postmortem",
+        "hiring_bar_setting"
+      ]
+    },
+    "axis_b": {
+      "name": "challenge",
+      "values": [
+        "remote_team",
+        "cross_functional_friction",
+        "skill_diversity",
+        "rapid_growth"
+      ]
+    },
+    "core_phrase": "building AI team culture"
+  },
+  "C08-Q44": {
+    "axis_a": {
+      "name": "failure_type",
+      "values": [
+        "deployment_incident",
+        "wrong_metric_choice",
+        "scope_misjudgment",
+        "data_leakage_bug"
+      ]
+    },
+    "axis_b": {
+      "name": "learning_outcome",
+      "values": [
+        "process_change",
+        "technical_safeguard",
+        "communication_improvement",
+        "personal_growth"
+      ]
+    },
+    "core_phrase": "learning from failure"
+  },
+  "C08-Q45": {
+    "axis_a": {
+      "name": "debt_type",
+      "values": [
+        "model_complexity",
+        "undocumented_pipeline",
+        "outdated_dependency",
+        "manual_process"
+      ]
+    },
+    "axis_b": {
+      "name": "strategy",
+      "values": [
+        "incremental_refactor",
+        "dedicated_sprint",
+        "deprecation_plan",
+        "risk_based_prioritization"
+      ]
+    },
+    "core_phrase": "technical debt management"
+  },
+  "C08-Q46": {
+    "axis_a": {
+      "name": "content_focus",
+      "values": [
+        "business_impact",
+        "risk_summary",
+        "roadmap",
+        "resource_ask"
+      ]
+    },
+    "axis_b": {
+      "name": "presentation_technique",
+      "values": [
+        "data_storytelling",
+        "one_page_summary",
+        "scenario_comparison",
+        "live_demo"
+      ]
+    },
+    "core_phrase": "executive presentation"
+  },
+  "C09-Q47": {
+    "axis_a": {
+      "name": "evaluation_criteria",
+      "values": [
+        "data_availability",
+        "problem_repeatability",
+        "error_tolerance",
+        "roi_potential"
+      ]
+    },
+    "axis_b": {
+      "name": "industry_context",
+      "values": [
+        "finance",
+        "manufacturing",
+        "retail",
+        "public_sector",
+        "healthcare"
+      ]
+    },
+    "core_phrase": "AI problem suitability"
+  },
+  "C09-Q48": {
+    "axis_a": {
+      "name": "component",
+      "values": [
+        "cost_estimation",
+        "benefit_projection",
+        "risk_assessment",
+        "timeline_planning"
+      ]
+    },
+    "axis_b": {
+      "name": "stakeholder",
+      "values": [
+        "cfo",
+        "business_unit_lead",
+        "it_leadership",
+        "board",
+        "external_investor"
+      ]
+    },
+    "core_phrase": "the business case for AI"
+  },
+  "C09-Q49": {
+    "axis_a": {
+      "name": "decision_factor",
+      "values": [
+        "core_competency_alignment",
+        "customization_need",
+        "cost_comparison",
+        "vendor_lock_in_risk"
+      ]
+    },
+    "axis_b": {
+      "name": "ai_tool_category",
+      "values": [
+        "llm_platform",
+        "mlops_tool",
+        "data_pipeline",
+        "monitoring_solution",
+        "vector_database"
+      ]
+    },
+    "core_phrase": "build vs buy decisions"
+  },
+  "C09-Q50": {
+    "axis_a": {
+      "name": "roadmap_element",
+      "values": [
+        "mvp_scope",
+        "feature_prioritization",
+        "technical_debt_allocation",
+        "stakeholder_alignment"
+      ]
+    },
+    "axis_b": {
+      "name": "planning_horizon",
+      "values": [
+        "quarterly",
+        "annual",
+        "multi_year",
+        "agile_iteration"
+      ]
+    },
+    "core_phrase": "AI product roadmapping"
+  },
+  "C09-Q51": {
+    "axis_a": {
+      "name": "adoption_barrier",
+      "values": [
+        "skill_gap",
+        "trust_deficit",
+        "workflow_disruption",
+        "unclear_value"
+      ]
+    },
+    "axis_b": {
+      "name": "enablement_approach",
+      "values": [
+        "training_program",
+        "champion_network",
+        "pilot_program",
+        "embedded_support"
+      ]
+    },
+    "core_phrase": "non-AI team adoption of AI"
+  },
+  "C09-Q52": {
+    "axis_a": {
+      "name": "strategic_consideration",
+      "values": [
+        "market_research",
+        "regulatory_landscape",
+        "talent_acquisition",
+        "partnership_strategy"
+      ]
+    },
+    "axis_b": {
+      "name": "industry_target",
+      "values": [
+        "healthcare",
+        "energy",
+        "logistics",
+        "education"
+      ]
+    },
+    "core_phrase": "AI strategy for a new industry"
+  },
+  "C09-Q53": {
+    "axis_a": {
+      "name": "metric_category",
+      "values": [
+        "delivery_velocity",
+        "model_quality",
+        "business_impact",
+        "team_health"
+      ]
+    },
+    "axis_b": {
+      "name": "measurement_challenge",
+      "values": [
+        "attribution_difficulty",
+        "lagging_indicator",
+        "cross_team_dependency",
+        "qualitative_vs_quantitative"
+      ]
+    },
+    "core_phrase": "AI team success metrics"
+  },
+  "C09-Q54": {
+    "axis_a": {
+      "name": "balance_dimension",
+      "values": [
+        "experimentation_budget",
+        "governance_overhead",
+        "deployment_speed",
+        "compliance_requirement"
+      ]
+    },
+    "axis_b": {
+      "name": "context",
+      "values": [
+        "regulated_industry",
+        "competitive_market",
+        "early_stage_startup",
+        "large_enterprise"
+      ]
+    },
+    "core_phrase": "innovation vs risk management"
+  },
+  "C10-Q55": {
+    "axis_a": {
+      "name": "principle",
+      "values": [
+        "fairness",
+        "transparency",
+        "accountability",
+        "privacy",
+        "safety",
+        "human_oversight",
+        "sustainability"
+      ]
+    },
+    "axis_b": {
+      "name": "application_context",
+      "values": [
+        "model_development",
+        "deployment_decision",
+        "data_governance",
+        "vendor_selection",
+        "incident_response"
+      ]
+    },
+    "core_phrase": "responsible AI principles"
+  },
+  "C10-Q56": {
+    "axis_a": {
+      "name": "regulation_context",
+      "values": [
+        "eu_ai_act",
+        "financial_services_regulation",
+        "healthcare_regulation",
+        "public_sector_procurement",
+        "employment_law",
+        "data_protection_law"
+      ]
+    },
+    "axis_b": {
+      "name": "explainability_technique",
+      "values": [
+        "feature_importance",
+        "counterfactual_explanation",
+        "model_documentation",
+        "decision_audit_trail",
+        "plain_language_summary",
+        "third_party_certification"
+      ]
+    },
+    "core_phrase": "regulatory explainability"
+  },
+  "C10-Q57": {
+    "axis_a": {
+      "name": "discovery_channel",
+      "values": [
+        "user_complaint",
+        "internal_audit",
+        "automated_monitoring",
+        "media_report",
+        "regulator_inquiry"
+      ]
+    },
+    "axis_b": {
+      "name": "response_action",
+      "values": [
+        "immediate_mitigation",
+        "root_cause_investigation",
+        "stakeholder_communication",
+        "model_retraining",
+        "policy_update",
+        "affected_user_remediation",
+        "public_disclosure"
+      ]
+    },
+    "core_phrase": "discriminatory output handling"
+  },
+  "C10-Q58": {
+    "axis_a": {
+      "name": "trend_area",
+      "values": [
+        "agentic_workflows",
+        "ai_governance_maturity",
+        "human_ai_collaboration",
+        "regulation_evolution",
+        "talent_market_shift",
+        "cost_democratization",
+        "industry_specific_adoption"
+      ]
+    },
+    "axis_b": {
+      "name": "implication",
+      "values": [
+        "organizational_structure",
+        "skill_requirement",
+        "competitive_dynamics",
+        "risk_landscape",
+        "investment_priority"
+      ]
+    },
+    "core_phrase": "the future of enterprise AI"
+  },
+  "C10-Q59": {
+    "axis_a": {
+      "name": "motivation_dimension",
+      "values": [
+        "technical_challenge",
+        "industry_impact",
+        "team_culture",
+        "growth_opportunity",
+        "mission_alignment",
+        "compensation_stability"
+      ]
+    },
+    "axis_b": {
+      "name": "contribution_area",
+      "values": [
+        "technical_expertise",
+        "domain_knowledge",
+        "process_improvement",
+        "mentorship",
+        "cross_functional_bridging"
+      ]
+    },
+    "core_phrase": "motivation for this company"
+  },
+  "C10-Q60": {
+    "axis_a": {
+      "name": "career_goal",
+      "values": [
+        "technical_leadership",
+        "people_management",
+        "domain_specialization",
+        "entrepreneurship",
+        "research_track"
+      ]
+    },
+    "axis_b": {
+      "name": "role_fit_angle",
+      "values": [
+        "skill_development",
+        "scale_of_impact",
+        "mentorship_availability",
+        "industry_exposure",
+        "technical_challenge_level",
+        "career_stage_match"
+      ]
+    },
+    "core_phrase": "career trajectory"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "questions": [
+    {
+      "id": "INTRO-0001",
+      "questionEN": "Please briefly introduce yourself — your background, key strengths, and why you're interested in the {role} position.",
+      "questionKR": "간단히 자기소개를 해주세요 — 배경, 강점, 그리고 {role} 포지션에 관심을 갖게 된 이유를 포함해서요."
+    }
+  ]
+}

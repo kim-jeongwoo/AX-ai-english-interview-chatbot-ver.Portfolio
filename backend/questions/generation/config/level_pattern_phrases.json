@@ -1,0 +1,32 @@
+{
+  "level_complexity_suffix": {
+    "A2": "",
+    "B1": " What steps would you take?",
+    "B2": " What trade-offs would you consider?",
+    "C1": " How would this decision change at scale, and what risks would you anticipate?"
+  },
+  "opening_marker": {
+    "experience_elicit": "Drawing on a specific past experience, ",
+    "methodology": "In terms of your usual working method, ",
+    "hypothetical": "Purely as a hypothetical scenario, ",
+    "opinion_judgment": "Speaking to your own judgment on this, "
+  },
+  "level_pattern_mid_phrase": {
+    "A2|experience_elicit": "handle",
+    "A2|methodology": "deal with",
+    "A2|hypothetical": "take care of",
+    "A2|opinion_judgment": "manage",
+    "B1|experience_elicit": "manage",
+    "B1|methodology": "coordinate",
+    "B1|hypothetical": "handle",
+    "B1|opinion_judgment": "oversee",
+    "B2|experience_elicit": "strategically manage",
+    "B2|methodology": "carefully coordinate",
+    "B2|hypothetical": "proactively handle",
+    "B2|opinion_judgment": "thoughtfully oversee",
+    "C1|experience_elicit": "systematically address and manage",
+    "C1|methodology": "rigorously coordinate and govern",
+    "C1|hypothetical": "comprehensively handle and mitigate",
+    "C1|opinion_judgment": "critically evaluate and oversee"
+  }
+}

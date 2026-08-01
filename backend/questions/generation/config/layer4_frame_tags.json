@@ -1,0 +1,16 @@
+{
+  "frame_tag": {
+    "narrative": "Looking back, ",
+    "hypothetical": "Hypothetically speaking, ",
+    "comparative": "When comparing priorities, ",
+    "cause_effect": "In terms of outcomes, ",
+    "prioritization": "Priority-wise, "
+  },
+  "frame_tag_ko": {
+    "narrative": "돌이켜보면, ",
+    "hypothetical": "가정해본다면, ",
+    "comparative": "우선순위를 비교해본다면, ",
+    "cause_effect": "결과 측면에서, ",
+    "prioritization": "우선순위 관점에서, "
+  }
+}

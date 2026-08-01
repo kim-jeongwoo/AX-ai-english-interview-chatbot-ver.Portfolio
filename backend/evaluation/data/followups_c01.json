@@ -1,0 +1,644 @@
+{
+  "Q-DEV-C01-A2-001": [
+    {
+      "id": "FUQ-A2-001-T1-1",
+      "trigger_keywords": ["model", "LLM", "ChatGPT"],
+      "psm_stage": "none",
+      "followup_en": "What specific model or tool did you use, and what exactly were you building or automating with it?",
+      "followup_ko": "구체적으로 어떤 모델이나 도구를 사용하셨나요? 그것으로 무엇을 만들거나 자동화하려 하셨나요?"
+    },
+    {
+      "id": "FUQ-A2-001-T1-2",
+      "trigger_keywords": ["model", "LLM", "ChatGPT"],
+      "psm_stage": "problem_solution",
+      "followup_en": "What was the most useful thing the model could do, and what was one thing it could not do that you needed?",
+      "followup_ko": "그 모델이 가장 유용하게 할 수 있었던 것은 무엇이었나요? 반대로 필요했지만 할 수 없었던 것은 무엇이었나요?"
+    },
+    {
+      "id": "FUQ-A2-001-T2-1",
+      "trigger_keywords": ["classification", "automation", "task"],
+      "psm_stage": "complete",
+      "followup_en": "How did you measure whether the task was completed successfully? What numbers or feedback told you it was working?",
+      "followup_ko": "작업이 성공적으로 완료됐다는 것을 어떻게 측정하셨나요? 어떤 수치나 피드백이 잘 작동하고 있다는 것을 알려줬나요?"
+    },
+    {
+      "id": "FUQ-A2-001-T2-2",
+      "trigger_keywords": ["classification", "automation", "task"],
+      "psm_stage": "problem_solution",
+      "followup_en": "If you had to solve the same problem again with a different tool, what would you change and why?",
+      "followup_ko": "같은 문제를 다른 도구로 다시 해결해야 한다면 무엇을 바꾸시겠습니까? 이유는 무엇인가요?"
+    }
+  ],
+  "Q-DEV-C01-A2-002": [
+    {
+      "id": "FUQ-A2-002-T1-1",
+      "trigger_keywords": ["hallucination", "wrong", "incorrect"],
+      "psm_stage": "none",
+      "followup_en": "Can you give me a specific example of an incorrect or made-up output you have seen from an AI model?",
+      "followup_ko": "AI 모델에서 직접 경험한 잘못되거나 만들어진 출력의 구체적인 예시를 들어주시겠어요?"
+    },
+    {
+      "id": "FUQ-A2-002-T1-2",
+      "trigger_keywords": ["hallucination", "wrong", "incorrect"],
+      "psm_stage": "problem_only",
+      "followup_en": "Besides checking the output yourself, what tool or automatic method could catch that kind of mistake before a user sees it?",
+      "followup_ko": "직접 확인하는 것 외에, 사용자가 보기 전에 그런 실수를 자동으로 잡을 수 있는 도구나 방법이 있을까요?"
+    },
+    {
+      "id": "FUQ-A2-002-T2-1",
+      "trigger_keywords": ["prompt"],
+      "psm_stage": "problem_solution",
+      "followup_en": "Can you describe how you changed a prompt to reduce incorrect outputs? What specifically did you add or remove?",
+      "followup_ko": "잘못된 출력을 줄이기 위해 프롬프트를 어떻게 변경하셨나요? 구체적으로 무엇을 추가하거나 제거하셨나요?"
+    },
+    {
+      "id": "FUQ-A2-002-T2-2",
+      "trigger_keywords": ["prompt"],
+      "psm_stage": "complete",
+      "followup_en": "Is improving the prompt enough on its own, or does the application also need additional checks after the model responds? Why?",
+      "followup_ko": "프롬프트를 개선하는 것만으로 충분한가요, 아니면 모델이 응답한 후 추가적인 검증 단계도 필요한가요? 이유는 무엇인가요?"
+    }
+  ],
+  "Q-DEV-C01-A2-003": [
+    {
+      "id": "FUQ-A2-003-T1-1",
+      "trigger_keywords": ["image", "vision"],
+      "psm_stage": "none",
+      "followup_en": "What type of images were you working with, and what specific information were you trying to extract or generate from them?",
+      "followup_ko": "어떤 유형의 이미지를 다루셨나요? 이미지에서 어떤 구체적인 정보를 추출하거나 생성하려 하셨나요?"
+    },
+    {
+      "id": "FUQ-A2-003-T1-2",
+      "trigger_keywords": ["image", "vision"],
+      "psm_stage": "problem_only",
+      "followup_en": "What was the hardest part of getting the AI to understand the images correctly? Did you find a way to fix it?",
+      "followup_ko": "AI가 이미지를 올바르게 이해하도록 하는 데 가장 어려운 부분은 무엇이었나요? 해결 방법을 찾으셨나요?"
+    },
+    {
+      "id": "FUQ-A2-003-T2-1",
+      "trigger_keywords": ["model", "GPT-4V", "Gemini"],
+      "psm_stage": "problem_solution",
+      "followup_en": "Why did you choose that specific model for the task? Were there other models you considered before deciding?",
+      "followup_ko": "그 작업에 그 특정 모델을 선택한 이유는 무엇인가요? 결정하기 전에 고려한 다른 모델이 있었나요?"
+    },
+    {
+      "id": "FUQ-A2-003-T2-2",
+      "trigger_keywords": ["model", "GPT-4V", "Gemini"],
+      "psm_stage": "complete",
+      "followup_en": "How did you verify that the model was reading or describing the images accurately enough for your purpose?",
+      "followup_ko": "모델이 목적에 충분히 정확하게 이미지를 읽거나 설명하고 있다는 것을 어떻게 검증하셨나요?"
+    }
+  ],
+  "Q-DEV-C01-A2-004": [
+    {
+      "id": "FUQ-A2-004-T1-1",
+      "trigger_keywords": ["accuracy"],
+      "psm_stage": "none",
+      "followup_en": "Can you give me a specific example — what accuracy score did you aim for, and why was that number your target?",
+      "followup_ko": "구체적인 예시를 들어주세요 — 목표로 한 정확도 수치는 얼마였으며, 왜 그 수치가 목표였나요?"
+    },
+    {
+      "id": "FUQ-A2-004-T1-2",
+      "trigger_keywords": ["accuracy"],
+      "psm_stage": "problem_only",
+      "followup_en": "Have you ever had a model with high accuracy that still failed in real use? What do you think went wrong?",
+      "followup_ko": "정확도가 높은데도 실제 사용에서 실패한 모델을 경험한 적이 있나요? 무엇이 잘못됐다고 생각하시나요?"
+    },
+    {
+      "id": "FUQ-A2-004-T2-1",
+      "trigger_keywords": ["F1", "validation"],
+      "psm_stage": "problem_solution",
+      "followup_en": "When the validation score looked good but the model still had problems, how did you figure out what was missing?",
+      "followup_ko": "검증 점수는 좋아 보이는데 모델에 여전히 문제가 있을 때, 무엇이 빠졌는지 어떻게 파악하셨나요?"
+    },
+    {
+      "id": "FUQ-A2-004-T2-2",
+      "trigger_keywords": ["F1", "validation"],
+      "psm_stage": "complete",
+      "followup_en": "Between precision and recall, which did you prioritize for that task, and who decided that the trade-off was acceptable?",
+      "followup_ko": "정밀도와 재현율 중 그 작업에서 어느 것을 우선시하셨나요? 그 트레이드오프가 수용 가능하다고 누가 결정했나요?"
+    }
+  ],
+  "Q-DEV-C01-A2-005": [
+    {
+      "id": "FUQ-A2-005-T1-1",
+      "trigger_keywords": ["missing"],
+      "psm_stage": "none",
+      "followup_en": "How would you decide whether to fill in the missing values or remove those rows entirely? What factors affect that decision?",
+      "followup_ko": "결측값을 채울지 아니면 해당 행을 완전히 제거할지 어떻게 결정하시겠습니까? 어떤 요소가 그 결정에 영향을 미치나요?"
+    },
+    {
+      "id": "FUQ-A2-005-T1-2",
+      "trigger_keywords": ["missing"],
+      "psm_stage": "problem_solution",
+      "followup_en": "After handling the missing values, how would you check that your fix did not accidentally introduce a new problem into the data?",
+      "followup_ko": "결측값을 처리한 후, 그 처리가 데이터에 새로운 문제를 의도치 않게 만들지 않았다는 것을 어떻게 확인하시겠습니까?"
+    },
+    {
+      "id": "FUQ-A2-005-T2-1",
+      "trigger_keywords": ["EDA", "inspect"],
+      "psm_stage": "problem_solution",
+      "followup_en": "What code or tool would you run first to get an overview of the dataset? What are the first three things you look for?",
+      "followup_ko": "데이터셋 개요를 파악하기 위해 처음 어떤 코드나 도구를 실행하시겠습니까? 가장 먼저 살펴볼 세 가지는 무엇인가요?"
+    },
+    {
+      "id": "FUQ-A2-005-T2-2",
+      "trigger_keywords": ["label"],
+      "psm_stage": "complete",
+      "followup_en": "If you found that 40% of one column's data was missing or mislabeled, what would you report to your team and what action would you recommend?",
+      "followup_ko": "한 열의 데이터 중 40%가 결측되거나 잘못 레이블됐다는 것을 발견했다면 팀에 어떻게 보고하고 어떤 조치를 권고하시겠습니까?"
+    }
+  ],
+  "Q-DEV-C01-B1-001": [
+    {
+      "id": "FUQ-B1-001-T1-1",
+      "trigger_keywords": ["RAG"],
+      "psm_stage": "problem_solution",
+      "followup_en": "Can you walk me through how RAG actually works in a production setting — specifically how the retrieval component and the language model interact?",
+      "followup_ko": "프로덕션 환경에서 RAG가 실제로 어떻게 작동하는지 설명해 주시겠어요? 특히 검색 컴포넌트와 언어 모델이 어떻게 상호작용하는지 중심으로요."
+    },
+    {
+      "id": "FUQ-B1-001-T1-2",
+      "trigger_keywords": ["RAG"],
+      "psm_stage": "complete",
+      "followup_en": "When you chose RAG over fine-tuning, what was your primary reason — and what risk did you accept with that decision?",
+      "followup_ko": "파인튜닝 대신 RAG를 선택한 주된 이유는 무엇이었나요? 그 결정으로 어떤 위험을 감수하셨나요?"
+    },
+    {
+      "id": "FUQ-B1-001-T2-1",
+      "trigger_keywords": ["fine-tuning"],
+      "psm_stage": "problem_only",
+      "followup_en": "What kind of training data do you need to fine-tune a language model effectively, and how do you ensure its quality?",
+      "followup_ko": "언어 모델을 효과적으로 파인튜닝하려면 어떤 종류의 학습 데이터가 필요하며, 그 품질을 어떻게 보장하시나요?"
+    },
+    {
+      "id": "FUQ-B1-001-T2-2",
+      "trigger_keywords": ["fine-tuning"],
+      "psm_stage": "problem_solution",
+      "followup_en": "After fine-tuning a model, how do you evaluate whether it actually improved on the target task — not just on the training data?",
+      "followup_ko": "모델을 파인튜닝한 후, 학습 데이터가 아닌 실제 대상 작업에서 성능이 향상됐는지 어떻게 평가하시나요?"
+    },
+    {
+      "id": "FUQ-B1-001-T3-1",
+      "trigger_keywords": ["latency", "cost"],
+      "psm_stage": "problem_solution",
+      "followup_en": "When RAG adds latency to the response, how do you decide what response time threshold is acceptable for the use case?",
+      "followup_ko": "RAG가 응답 시간에 지연을 추가할 때, 해당 사용 사례에서 허용 가능한 응답 시간 기준을 어떻게 결정하시나요?"
+    },
+    {
+      "id": "FUQ-B1-001-T3-2",
+      "trigger_keywords": ["latency", "cost"],
+      "psm_stage": "complete",
+      "followup_en": "If both RAG and fine-tuning seemed viable, which cost would you calculate first to make the final decision — and what would that calculation look like?",
+      "followup_ko": "RAG와 파인튜닝 모두 가능해 보일 때, 최종 결정을 위해 어떤 비용을 먼저 계산하시겠습니까? 그 계산은 어떤 모습일까요?"
+    }
+  ],
+  "Q-DEV-C01-B1-002": [
+    {
+      "id": "FUQ-B1-002-T1-1",
+      "trigger_keywords": ["RAG"],
+      "psm_stage": "problem_solution",
+      "followup_en": "After adding RAG to reduce hallucination, how did you measure the improvement? What metric went up, and by how much?",
+      "followup_ko": "할루시네이션 감소를 위해 RAG를 추가한 후, 개선을 어떻게 측정하셨나요? 어떤 지표가 얼마나 향상됐나요?"
+    },
+    {
+      "id": "FUQ-B1-002-T1-2",
+      "trigger_keywords": ["RAG"],
+      "psm_stage": "complete",
+      "followup_en": "RAG adds retrieval latency and infrastructure cost — how did you decide the reliability improvement was worth those trade-offs?",
+      "followup_ko": "RAG는 검색 지연과 인프라 비용을 추가합니다 — 신뢰성 향상이 그 트레이드오프를 감수할 만한 가치가 있다고 어떻게 판단하셨나요?"
+    },
+    {
+      "id": "FUQ-B1-002-T2-1",
+      "trigger_keywords": ["prompt"],
+      "psm_stage": "problem_only",
+      "followup_en": "Can you give a specific example of a prompt change you made that reduced hallucination — what was different before and after?",
+      "followup_ko": "할루시네이션을 줄인 프롬프트 변경의 구체적인 예시를 들어주시겠어요? 전후에 무엇이 달랐나요?"
+    },
+    {
+      "id": "FUQ-B1-002-T2-2",
+      "trigger_keywords": ["prompt"],
+      "psm_stage": "problem_solution",
+      "followup_en": "At what point did you decide that prompt engineering alone was not enough and a different technique — like RAG or output validation — was needed?",
+      "followup_ko": "프롬프트 엔지니어링만으로는 부족하다고 판단하고 RAG나 출력 검증 같은 다른 기법이 필요하다고 결정한 시점은 언제였나요?"
+    },
+    {
+      "id": "FUQ-B1-002-T3-1",
+      "trigger_keywords": ["validation", "output"],
+      "psm_stage": "complete",
+      "followup_en": "How did you design the output validation step — was it rule-based, a secondary model, or human review? What did each approach catch?",
+      "followup_ko": "출력 검증 단계를 어떻게 설계하셨나요? 규칙 기반, 보조 모델, 사람 검토 중 무엇이었나요? 각 방법이 무엇을 잡아냈나요?"
+    },
+    {
+      "id": "FUQ-B1-002-T3-2",
+      "trigger_keywords": ["validation", "source"],
+      "psm_stage": "problem_solution",
+      "followup_en": "If the validation step rejects an output, what happens next in your system — does it retry, fall back to a different response, or escalate to a human?",
+      "followup_ko": "검증 단계가 출력을 거부하면 시스템에서 다음에 무슨 일이 일어나나요? 재시도, 다른 응답으로 대체, 사람에게 에스컬레이션 중 무엇인가요?"
+    }
+  ],
+  "Q-DEV-C01-B1-003": [
+    {
+      "id": "FUQ-B1-003-T1-1",
+      "trigger_keywords": ["agent", "agentic"],
+      "psm_stage": "none",
+      "followup_en": "What specifically do you mean by agentic AI — can you give a concrete example of a task it can now handle that previously required a human decision?",
+      "followup_ko": "에이전틱 AI가 구체적으로 무엇을 의미하나요? 이전에는 사람의 결정이 필요했지만 지금은 처리할 수 있는 작업의 구체적인 예를 들어주시겠어요?"
+    },
+    {
+      "id": "FUQ-B1-003-T1-2",
+      "trigger_keywords": ["agent", "agentic"],
+      "psm_stage": "problem_solution",
+      "followup_en": "What new failure modes does agentic AI introduce that do not exist in traditional software? How would you design against them?",
+      "followup_ko": "에이전틱 AI는 전통적인 소프트웨어에는 없는 어떤 새로운 장애 유형을 만들어내나요? 이를 방지하는 설계를 어떻게 하시겠습니까?"
+    },
+    {
+      "id": "FUQ-B1-003-T2-1",
+      "trigger_keywords": ["code generation"],
+      "psm_stage": "problem_solution",
+      "followup_en": "How does AI code generation change what software engineers are responsible for — what skills become more important and which become less?",
+      "followup_ko": "AI 코드 생성은 소프트웨어 엔지니어의 책임을 어떻게 바꾸나요? 어떤 역량이 더 중요해지고 어떤 것이 덜 중요해지나요?"
+    },
+    {
+      "id": "FUQ-B1-003-T2-2",
+      "trigger_keywords": ["code generation"],
+      "psm_stage": "complete",
+      "followup_en": "What are the current limits of AI code generation that still require senior engineering judgment — can you give a concrete example?",
+      "followup_ko": "아직 시니어 엔지니어링 판단력이 필요한 AI 코드 생성의 현재 한계는 무엇인가요? 구체적인 예를 들어주시겠어요?"
+    }
+  ],
+  "Q-DEV-C01-B1-004": [
+    {
+      "id": "FUQ-B1-004-T1-1",
+      "trigger_keywords": ["F1"],
+      "psm_stage": "problem_solution",
+      "followup_en": "Can you describe a case where optimizing for F1 led to a decision the business team questioned? How did you resolve the disagreement?",
+      "followup_ko": "F1 최적화가 비즈니스 팀이 의문을 제기하는 결정으로 이어진 사례를 설명해 주시겠어요? 이견을 어떻게 해결하셨나요?"
+    },
+    {
+      "id": "FUQ-B1-004-T1-2",
+      "trigger_keywords": ["F1"],
+      "psm_stage": "complete",
+      "followup_en": "If F1 was the agreed metric but the product team cared more about user experience than the score, how would you bridge that gap?",
+      "followup_ko": "F1이 합의된 지표였지만 제품 팀이 점수보다 사용자 경험을 더 중요시했다면 그 간극을 어떻게 메우시겠습니까?"
+    },
+    {
+      "id": "FUQ-B1-004-T2-1",
+      "trigger_keywords": ["precision", "recall"],
+      "psm_stage": "problem_only",
+      "followup_en": "In your use case, which was more costly — a false positive or a false negative? How did that affect which metric you prioritized?",
+      "followup_ko": "해당 사용 사례에서 어느 쪽이 더 큰 피해를 야기했나요 — 거짓 양성인가요, 거짓 음성인가요? 그것이 지표 우선순위 선택에 어떤 영향을 미쳤나요?"
+    },
+    {
+      "id": "FUQ-B1-004-T2-2",
+      "trigger_keywords": ["precision", "recall"],
+      "psm_stage": "problem_solution",
+      "followup_en": "When you had to trade off precision for recall, who made the final call — engineering or the business side — and how did you present the trade-off?",
+      "followup_ko": "정밀도를 희생해 재현율을 높여야 했을 때, 최종 결정은 엔지니어링 측에서 했나요 비즈니스 측에서 했나요? 트레이드오프를 어떻게 제시하셨나요?"
+    }
+  ],
+  "Q-DEV-C01-B1-005": [
+    {
+      "id": "FUQ-B1-005-T1-1",
+      "trigger_keywords": ["EDA"],
+      "psm_stage": "none",
+      "followup_en": "Walk me through the actual steps of an EDA you have done — what code you ran first, what you looked for, and what surprised you.",
+      "followup_ko": "실제로 수행한 EDA의 단계를 설명해 주세요 — 처음 실행한 코드, 찾으려 한 것, 그리고 놀라웠던 발견을 포함해서요."
+    },
+    {
+      "id": "FUQ-B1-005-T1-2",
+      "trigger_keywords": ["EDA"],
+      "psm_stage": "problem_solution",
+      "followup_en": "After completing your EDA, how did you communicate the findings to a team member who does not code? What did you show them?",
+      "followup_ko": "EDA를 마친 후, 코딩을 하지 않는 팀원에게 결과를 어떻게 전달하셨나요? 무엇을 보여주셨나요?"
+    },
+    {
+      "id": "FUQ-B1-005-T2-1",
+      "trigger_keywords": ["outlier"],
+      "psm_stage": "problem_only",
+      "followup_en": "When you detect an outlier in training data, how do you decide whether it is a real edge case or a data quality error? What is your process?",
+      "followup_ko": "학습 데이터에서 이상값을 감지했을 때, 그것이 실제 엣지 케이스인지 데이터 품질 오류인지 어떻게 결정하시나요? 과정을 설명해 주세요."
+    },
+    {
+      "id": "FUQ-B1-005-T2-2",
+      "trigger_keywords": ["outlier"],
+      "psm_stage": "problem_solution",
+      "followup_en": "Have you ever removed outliers that turned out to be important edge cases for the model? How did you discover that, and what did you do?",
+      "followup_ko": "제거했던 이상값이 모델에 중요한 엣지 케이스였다는 것을 나중에 알게 된 적이 있나요? 어떻게 발견하셨고 어떻게 대처하셨나요?"
+    }
+  ],
+  "Q-DEV-C01-B2-001": [
+    {
+      "id": "FUQ-B2-001-T1-1",
+      "trigger_keywords": ["RAG"],
+      "psm_stage": "problem_solution",
+      "followup_en": "How did you design the retrieval component specifically — what was your chunking strategy, embedding model choice, and how did you evaluate retrieval quality separately from generation quality?",
+      "followup_ko": "검색 컴포넌트를 구체적으로 어떻게 설계하셨나요? 청킹 전략, 임베딩 모델 선택, 그리고 생성 품질과 별도로 검색 품질을 어떻게 평가하셨는지 설명해 주세요."
+    },
+    {
+      "id": "FUQ-B2-001-T1-2",
+      "trigger_keywords": ["RAG"],
+      "psm_stage": "complete",
+      "followup_en": "Looking back, was there a moment after deployment when you reconsidered switching from RAG to fine-tuning — or vice versa? What triggered that reconsideration?",
+      "followup_ko": "돌아보면, 배포 후 RAG에서 파인튜닝으로 — 또는 그 반대로 — 전환을 재고한 순간이 있었나요? 무엇이 그 재고를 촉발했나요?"
+    },
+    {
+      "id": "FUQ-B2-001-T2-1",
+      "trigger_keywords": ["latency", "cost"],
+      "psm_stage": "complete",
+      "followup_en": "What was your actual latency SLA for that service, and how did your chosen approach perform against that target under real production load?",
+      "followup_ko": "해당 서비스의 실제 레이턴시 SLA는 얼마였나요? 실제 프로덕션 부하에서 선택한 방식이 그 목표에 어떻게 부합했나요?"
+    },
+    {
+      "id": "FUQ-B2-001-T2-2",
+      "trigger_keywords": ["latency", "cost"],
+      "psm_stage": "problem_solution",
+      "followup_en": "If both latency and cost exceeded expectations after deployment, which would you address first — and what would that fix look like technically?",
+      "followup_ko": "배포 후 레이턴시와 비용이 모두 예상을 초과했다면 어느 것을 먼저 해결하시겠습니까? 기술적으로 그 해결책은 어떤 모습일까요?"
+    }
+  ],
+  "Q-DEV-C01-B2-002": [
+    {
+      "id": "FUQ-B2-002-T1-1",
+      "trigger_keywords": ["RAG"],
+      "psm_stage": "complete",
+      "followup_en": "How do you measure RAG retrieval quality independently — what specific metric do you use at the retrieval stage alone, separate from the final answer quality?",
+      "followup_ko": "RAG 검색 품질을 독립적으로 어떻게 측정하시나요? 최종 답변 품질과 분리해서, 검색 단계에만 적용하는 구체적인 지표가 있나요?"
+    },
+    {
+      "id": "FUQ-B2-002-T1-2",
+      "trigger_keywords": ["RAG"],
+      "psm_stage": "problem_solution",
+      "followup_en": "When retrieval returns irrelevant chunks, does your system still generate an answer — or does it have a fallback that prevents fabrication?",
+      "followup_ko": "검색이 관련 없는 청크를 반환할 때, 시스템이 여전히 답변을 생성하나요? 아니면 조작을 방지하는 폴백이 있나요?"
+    },
+    {
+      "id": "FUQ-B2-002-T2-1",
+      "trigger_keywords": ["output validation"],
+      "psm_stage": "complete",
+      "followup_en": "What is the false-positive rate of your output validation — how often does it wrongly reject a correct output, and how do you handle that case?",
+      "followup_ko": "출력 검증의 거짓 양성 비율은 얼마였나요? 올바른 출력을 잘못 거부하는 경우가 얼마나 있었으며, 그 경우를 어떻게 처리하셨나요?"
+    },
+    {
+      "id": "FUQ-B2-002-T2-2",
+      "trigger_keywords": ["output validation"],
+      "psm_stage": "problem_solution",
+      "followup_en": "Is your output validation layer a static rule set, or does it update over time — and what triggers an update to its rules?",
+      "followup_ko": "출력 검증 레이어는 정적 규칙 집합인가요, 아니면 시간이 지남에 따라 업데이트되나요? 규칙 업데이트를 촉발하는 것은 무엇인가요?"
+    }
+  ],
+  "Q-DEV-C01-B2-003": [
+    {
+      "id": "FUQ-B2-003-T1-1",
+      "trigger_keywords": ["agent", "agentic workflow"],
+      "psm_stage": "complete",
+      "followup_en": "What specific architectural decision in your system changed because of agentic LLMs — not just what you use them for, but what design pattern became possible or necessary?",
+      "followup_ko": "에이전틱 LLM으로 인해 시스템의 어떤 구체적인 아키텍처 결정이 바뀌었나요? 사용 용도가 아니라, 어떤 설계 패턴이 가능해지거나 필요해졌는지요."
+    },
+    {
+      "id": "FUQ-B2-003-T1-2",
+      "trigger_keywords": ["agent", "agentic workflow"],
+      "psm_stage": "problem_solution",
+      "followup_en": "What failure modes in agentic systems have you encountered or specifically designed against that do not exist in non-agentic LLM use?",
+      "followup_ko": "에이전틱 시스템에서 비에이전틱 LLM 사용에는 없는, 직접 경험하거나 특별히 설계로 방지한 장애 유형은 무엇인가요?"
+    },
+    {
+      "id": "FUQ-B2-003-T2-1",
+      "trigger_keywords": ["context window"],
+      "psm_stage": "problem_solution",
+      "followup_en": "How does a longer context window change your approach to document retrieval or prompt design? Can you give a concrete before-and-after example?",
+      "followup_ko": "더 긴 컨텍스트 윈도우는 문서 검색이나 프롬프트 설계 방식을 어떻게 바꾸나요? 구체적인 전후 비교 예시를 들어주시겠어요?"
+    },
+    {
+      "id": "FUQ-B2-003-T2-2",
+      "trigger_keywords": ["context window"],
+      "psm_stage": "complete",
+      "followup_en": "Despite larger context windows being available, are there cases where you still prefer RAG over putting everything in context? What drives that decision?",
+      "followup_ko": "더 큰 컨텍스트 윈도우를 사용할 수 있음에도 불구하고, 모든 것을 컨텍스트에 넣는 대신 여전히 RAG를 선호하는 경우가 있나요? 어떤 이유가 그 결정을 이끄나요?"
+    }
+  ],
+  "Q-DEV-C01-B2-004": [
+    {
+      "id": "FUQ-B2-004-T1-1",
+      "trigger_keywords": ["CLIP", "vision"],
+      "psm_stage": "problem_solution",
+      "followup_en": "When you used a vision-language model, how did you evaluate whether the image understanding was accurate enough — automated metrics or human review?",
+      "followup_ko": "비전-언어 모델을 사용했을 때, 이미지 이해가 충분히 정확한지 어떻게 평가하셨나요? 자동화된 지표인가요, 사람의 검토인가요?"
+    },
+    {
+      "id": "FUQ-B2-004-T1-2",
+      "trigger_keywords": ["CLIP", "vision"],
+      "psm_stage": "complete",
+      "followup_en": "If your vision-language model performed well on training images but degraded on real-world images, what would you check first to diagnose the problem?",
+      "followup_ko": "비전-언어 모델이 학습 이미지에서는 잘 작동했지만 실제 환경 이미지에서는 성능이 저하됐다면, 문제를 진단하기 위해 가장 먼저 무엇을 확인하시겠습니까?"
+    },
+    {
+      "id": "FUQ-B2-004-T2-1",
+      "trigger_keywords": ["alignment"],
+      "psm_stage": "problem_only",
+      "followup_en": "What exactly was misaligned — was it the image representation, the text representation, a domain mismatch, or something else? How did you diagnose that?",
+      "followup_ko": "정확히 무엇이 정렬되지 않았나요? 이미지 표현, 텍스트 표현, 도메인 불일치 중 어느 것이었나요? 어떻게 진단하셨나요?"
+    },
+    {
+      "id": "FUQ-B2-004-T2-2",
+      "trigger_keywords": ["alignment"],
+      "psm_stage": "problem_solution",
+      "followup_en": "How did you measure the degree of alignment between modalities, and what threshold told you that alignment was good enough to move to production?",
+      "followup_ko": "모달리티 간 정렬 수준을 어떻게 측정하셨나요? 어떤 임계값이 정렬이 프로덕션으로 이동할 만큼 충분하다는 것을 알려줬나요?"
+    }
+  ],
+  "Q-DEV-C01-B2-005": [
+    {
+      "id": "FUQ-B2-005-T1-1",
+      "trigger_keywords": ["LLM judge"],
+      "psm_stage": "complete",
+      "followup_en": "How do you calibrate your LLM-as-judge to ensure it stays consistent — and what do you do when the judge model is upgraded and its ratings shift?",
+      "followup_ko": "LLM-as-judge의 일관성을 보장하기 위해 어떻게 보정하시나요? 판정 모델이 업그레이드되어 점수가 달라질 때 어떻게 하시나요?"
+    },
+    {
+      "id": "FUQ-B2-005-T1-2",
+      "trigger_keywords": ["LLM judge"],
+      "psm_stage": "problem_solution",
+      "followup_en": "What dimensions does your LLM judge evaluate — and when human annotators disagree with the LLM judge, whose rating do you trust, and why?",
+      "followup_ko": "LLM 판정자가 평가하는 차원은 무엇인가요? 인간 주석자와 LLM 판정자가 의견이 다를 때, 누구의 점수를 신뢰하며 그 이유는 무엇인가요?"
+    },
+    {
+      "id": "FUQ-B2-005-T2-1",
+      "trigger_keywords": ["human eval"],
+      "psm_stage": "problem_solution",
+      "followup_en": "How do you sample responses for human evaluation — randomly, adversarially, or based on automated signals? What did human review discover that automated metrics missed?",
+      "followup_ko": "인간 평가를 위한 응답을 어떻게 샘플링하시나요? 무작위, 적대적, 또는 자동화 신호 기반 중 어느 방식인가요? 인간 검토에서 자동 지표가 놓친 것은 무엇이었나요?"
+    },
+    {
+      "id": "FUQ-B2-005-T2-2",
+      "trigger_keywords": ["human eval"],
+      "psm_stage": "complete",
+      "followup_en": "When human evaluators disagree on a rating, how do you resolve that — majority vote, adjudication, or something else — and how does inter-annotator agreement factor into your confidence in the evaluation?",
+      "followup_ko": "인간 평가자들이 점수에 동의하지 않을 때 어떻게 해결하시나요? 다수결, 중재, 또는 다른 방법인가요? 평가자 간 일치도가 평가에 대한 신뢰도에 어떻게 영향을 미치나요?"
+    }
+  ],
+  "Q-DEV-C01-C1-001": [
+    {
+      "id": "FUQ-C1-001-T1-1",
+      "trigger_keywords": ["vendor lock-in"],
+      "psm_stage": "complete",
+      "followup_en": "Beyond switching costs, what operational risks does vendor lock-in create in a regulated enterprise — and how would you design an abstraction layer to preserve optionality?",
+      "followup_ko": "전환 비용 외에, 규제된 기업 환경에서 벤더 종속이 만들어내는 운영 위험은 무엇인가요? 선택지를 보존하기 위한 추상화 레이어를 어떻게 설계하시겠습니까?"
+    },
+    {
+      "id": "FUQ-C1-001-T1-2",
+      "trigger_keywords": ["vendor lock-in"],
+      "psm_stage": "problem_solution",
+      "followup_en": "If the enterprise had already committed to one foundation model vendor, how would you structure the architecture to preserve the ability to switch without a full rebuild?",
+      "followup_ko": "기업이 이미 하나의 파운데이션 모델 벤더에 커밋했다면, 전면 재구축 없이 전환 가능성을 유지하는 아키텍처를 어떻게 구성하시겠습니까?"
+    },
+    {
+      "id": "FUQ-C1-001-T2-1",
+      "trigger_keywords": ["data residency"],
+      "psm_stage": "complete",
+      "followup_en": "How does data residency regulation specifically change which components of an LLM system must be on-premise versus cloud-hosted?",
+      "followup_ko": "데이터 거주권 규제는 LLM 시스템의 어떤 컴포넌트를 온프레미스에 두어야 하고 어떤 것을 클라우드에 두어도 되는지를 어떻게 구체적으로 바꾸나요?"
+    },
+    {
+      "id": "FUQ-C1-001-T2-2",
+      "trigger_keywords": ["data residency"],
+      "psm_stage": "problem_solution",
+      "followup_en": "In a hybrid on-premise and cloud architecture, how do you technically ensure regulated data never reaches an external API — what is the enforcement mechanism?",
+      "followup_ko": "온프레미스와 클라우드가 혼합된 아키텍처에서, 규제 대상 데이터가 외부 API에 절대 도달하지 않도록 기술적으로 어떻게 보장하나요? 시행 메커니즘은 무엇인가요?"
+    }
+  ],
+  "Q-DEV-C01-C1-002": [
+    {
+      "id": "FUQ-C1-002-T1-1",
+      "trigger_keywords": ["guardrails"],
+      "psm_stage": "complete",
+      "followup_en": "What does your input guardrail specifically check for — prompt injection, off-topic requests, PII — and how do you update it when new attack patterns emerge?",
+      "followup_ko": "입력 가드레일이 구체적으로 무엇을 확인하나요? 프롬프트 인젝션, 주제 이탈 요청, PII 중 무엇인가요? 새로운 공격 패턴이 등장할 때 어떻게 업데이트하시나요?"
+    },
+    {
+      "id": "FUQ-C1-002-T1-2",
+      "trigger_keywords": ["guardrails"],
+      "psm_stage": "problem_solution",
+      "followup_en": "When an input guardrail blocks a legitimate user request — a false positive — how do you detect that pattern and prevent it from degrading user experience?",
+      "followup_ko": "입력 가드레일이 정당한 사용자 요청을 차단하는 거짓 양성이 발생할 때, 그 패턴을 어떻게 감지하고 사용자 경험 저하를 어떻게 방지하시나요?"
+    },
+    {
+      "id": "FUQ-C1-002-T2-1",
+      "trigger_keywords": ["graceful degradation", "fallback"],
+      "psm_stage": "complete",
+      "followup_en": "Can you describe your fallback chain in detail — when the primary LLM path fails, what are the next steps in sequence, and what is the recovery time target?",
+      "followup_ko": "폴백 체인을 자세히 설명해 주시겠어요? 기본 LLM 경로가 실패할 때 다음 단계는 순서대로 무엇이며, 복구 시간 목표는 얼마인가요?"
+    },
+    {
+      "id": "FUQ-C1-002-T2-2",
+      "trigger_keywords": ["graceful degradation", "fallback"],
+      "psm_stage": "problem_solution",
+      "followup_en": "In a real-time user-facing system, how do you communicate a degraded-mode event to users without revealing system internals or eroding trust?",
+      "followup_ko": "실시간 사용자 대면 시스템에서 시스템 내부를 노출하거나 신뢰를 손상시키지 않으면서 저하 모드 이벤트를 사용자에게 어떻게 전달하시나요?"
+    }
+  ],
+  "Q-DEV-C01-C1-003": [
+    {
+      "id": "FUQ-C1-003-T1-1",
+      "trigger_keywords": ["hybrid"],
+      "psm_stage": "complete",
+      "followup_en": "In a hybrid RAG + fine-tuned architecture, what principle guides which knowledge lives in the model weights versus the retrieval index?",
+      "followup_ko": "RAG와 파인튜닝을 결합한 하이브리드 아키텍처에서, 어떤 지식이 모델 가중치에 있어야 하고 어떤 것이 검색 인덱스에 있어야 하는지를 결정하는 원칙은 무엇인가요?"
+    },
+    {
+      "id": "FUQ-C1-003-T1-2",
+      "trigger_keywords": ["hybrid"],
+      "psm_stage": "problem_solution",
+      "followup_en": "When the fine-tuned model's internal knowledge conflicts with what retrieval returns, how does your system resolve that contradiction in the output?",
+      "followup_ko": "파인튜닝 모델의 내부 지식이 검색 결과와 충돌할 때, 시스템은 출력에서 그 모순을 어떻게 해결하나요?"
+    },
+    {
+      "id": "FUQ-C1-003-T2-1",
+      "trigger_keywords": ["fine-tuning cadence", "maintenance"],
+      "psm_stage": "complete",
+      "followup_en": "How do you detect that a fine-tuned model needs retraining — is it triggered by performance metrics, distribution drift, or a fixed schedule? What is your monitoring setup?",
+      "followup_ko": "파인튜닝 모델이 재학습이 필요하다는 것을 어떻게 감지하시나요? 성능 지표, 분포 변화, 고정 스케줄 중 무엇이 트리거인가요? 모니터링 설정은 어떻게 되어 있나요?"
+    },
+    {
+      "id": "FUQ-C1-003-T2-2",
+      "trigger_keywords": ["fine-tuning cadence", "maintenance"],
+      "psm_stage": "problem_solution",
+      "followup_en": "If the fine-tuned model's performance degraded between scheduled retraining cycles, what interim measures would you take to maintain service quality?",
+      "followup_ko": "예정된 재학습 주기 사이에 파인튜닝 모델 성능이 저하됐다면, 서비스 품질을 유지하기 위해 어떤 임시 조치를 취하시겠습니까?"
+    }
+  ],
+  "Q-DEV-C01-C1-004": [
+    {
+      "id": "FUQ-C1-004-T1-1",
+      "trigger_keywords": ["multimodal embedding", "vector store"],
+      "psm_stage": "complete",
+      "followup_en": "How do you ensure that text and image embeddings occupy a compatible semantic space for meaningful cross-modal retrieval — what model or alignment technique do you use?",
+      "followup_ko": "텍스트와 이미지 임베딩이 의미 있는 크로스모달 검색을 위해 호환 가능한 의미 공간을 차지하도록 어떻게 보장하시나요? 어떤 모델이나 정렬 기법을 사용하시나요?"
+    },
+    {
+      "id": "FUQ-C1-004-T1-2",
+      "trigger_keywords": ["multimodal embedding", "vector store"],
+      "psm_stage": "problem_solution",
+      "followup_en": "When a text query retrieves the wrong image because of embedding space misalignment, how do you diagnose whether the problem is in the query embedding, image embedding, or similarity metric?",
+      "followup_ko": "임베딩 공간 불일치로 텍스트 쿼리가 잘못된 이미지를 검색할 때, 문제가 쿼리 임베딩, 이미지 임베딩, 유사도 메트릭 중 어디에 있는지 어떻게 진단하시나요?"
+    },
+    {
+      "id": "FUQ-C1-004-T2-1",
+      "trigger_keywords": ["latency budget", "chunking"],
+      "psm_stage": "complete",
+      "followup_en": "With multiple modalities contributing to overall latency, how do you allocate your latency budget across retrieval, embedding, and generation — and what is your optimization priority order?",
+      "followup_ko": "여러 모달리티가 전체 레이턴시에 기여할 때, 검색·임베딩·생성 단계에 레이턴시 예산을 어떻게 배분하시나요? 최적화 우선순위는 무엇인가요?"
+    },
+    {
+      "id": "FUQ-C1-004-T2-2",
+      "trigger_keywords": ["latency budget", "chunking"],
+      "psm_stage": "problem_solution",
+      "followup_en": "When the system exceeds its latency SLA under peak load, what is the first optimization you apply — and which optimization do you deliberately avoid because it degrades output quality too much?",
+      "followup_ko": "피크 부하에서 시스템이 레이턴시 SLA를 초과할 때, 처음 적용하는 최적화는 무엇인가요? 반대로, 품질을 너무 많이 저하시키기 때문에 의도적으로 피하는 최적화는 무엇인가요?"
+    }
+  ],
+  "Q-DEV-C01-C1-005": [
+    {
+      "id": "FUQ-C1-005-T1-1",
+      "trigger_keywords": ["inter-annotator agreement"],
+      "psm_stage": "complete",
+      "followup_en": "What inter-annotator agreement score do you consider acceptable for a subjective NLP evaluation task — and how did you arrive at that specific threshold?",
+      "followup_ko": "주관적인 NLP 평가 작업에서 수용 가능한 평가자 간 일치도 점수는 얼마라고 생각하시나요? 그 특정 임계값에 어떻게 도달하셨나요?"
+    },
+    {
+      "id": "FUQ-C1-005-T1-2",
+      "trigger_keywords": ["inter-annotator agreement"],
+      "psm_stage": "problem_solution",
+      "followup_en": "When annotators persistently disagree on a category of examples, how do you handle those cases — exclude them, adjudicate them, or create a separate evaluation tier for ambiguous cases?",
+      "followup_ko": "주석자들이 특정 유형의 예시에서 지속적으로 의견이 다를 때, 그 사례들을 어떻게 처리하시나요? 제외, 중재, 또는 모호한 사례를 위한 별도 평가 계층 생성 중 무엇인가요?"
+    },
+    {
+      "id": "FUQ-C1-005-T2-1",
+      "trigger_keywords": ["calibration", "LLM judge"],
+      "psm_stage": "complete",
+      "followup_en": "How do you detect that your LLM judge has drifted — meaning it now rates responses differently from how it rated them six months ago — and what is your recalibration process?",
+      "followup_ko": "LLM 판정자가 드리프트됐다는 것 — 즉 6개월 전과 다르게 응답을 평가하게 됐다는 것 — 을 어떻게 감지하시나요? 재보정 프로세스는 무엇인가요?"
+    },
+    {
+      "id": "FUQ-C1-005-T2-2",
+      "trigger_keywords": ["calibration", "LLM judge"],
+      "psm_stage": "problem_solution",
+      "followup_en": "If your LLM judge gives systematically different ratings after a model upgrade, how do you decide whether to recalibrate the judge or revert to the previous judge version?",
+      "followup_ko": "LLM 판정자가 모델 업그레이드 후 체계적으로 다른 평가를 줄 때, 판정자를 재보정할지 이전 판정자 버전으로 되돌릴지 어떻게 결정하시나요?"
+    },
+    {
+      "id": "FUQ-C1-005-T3-1",
+      "trigger_keywords": ["evaluation drift"],
+      "psm_stage": "complete",
+      "followup_en": "How do you detect evaluation drift — where your benchmark no longer reflects real-world quality — before it causes you to ship a regression you did not catch?",
+      "followup_ko": "벤치마크가 더 이상 실제 품질을 반영하지 않아 잡지 못한 회귀가 배포되기 전에, 평가 드리프트를 어떻게 감지하시나요?"
+    },
+    {
+      "id": "FUQ-C1-005-T3-2",
+      "trigger_keywords": ["evaluation drift"],
+      "psm_stage": "problem_solution",
+      "followup_en": "What is your process for retiring or updating a benchmark when it becomes too easy for your models — and how do you ensure continuity in performance tracking history?",
+      "followup_ko": "벤치마크가 모델에게 너무 쉬워졌을 때 이를 폐기하거나 업데이트하는 프로세스는 무엇인가요? 성능 추적 이력의 연속성은 어떻게 보장하시나요?"
+    }
+  ]
+}

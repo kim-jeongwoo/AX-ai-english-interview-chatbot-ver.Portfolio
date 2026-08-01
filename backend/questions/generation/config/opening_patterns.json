@@ -1,0 +1,36 @@
+{
+  "experience_elicit": {
+    "name_ko": "경험 유도형",
+    "cap_ratio": 0.3,
+    "templates": [
+      "Describe a time when {context}.",
+      "Tell me about a situation where {context}.",
+      "Walk me through a specific experience where {context}."
+    ]
+  },
+  "methodology": {
+    "name_ko": "방법론 질문형",
+    "cap_ratio": 0.3,
+    "templates": [
+      "What is your approach to {context}?",
+      "How do you {context}?",
+      "What steps do you typically take when dealing with {context}?"
+    ]
+  },
+  "hypothetical": {
+    "name_ko": "상황 가정형",
+    "cap_ratio": 0.2,
+    "templates": [
+      "Imagine you were tasked with {context}. How would you proceed?",
+      "How would you handle {context}?"
+    ]
+  },
+  "opinion_judgment": {
+    "name_ko": "의견·판단형",
+    "cap_ratio": 0.2,
+    "templates": [
+      "What do you think about {context}?",
+      "In your opinion, how should we approach {context}?"
+    ]
+  }
+}

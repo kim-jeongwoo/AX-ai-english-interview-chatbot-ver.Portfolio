@@ -1,0 +1,49 @@
+{
+  "probes": {
+    "clarification": {
+      "name_ko": "구체화 요청형",
+      "axis_used": "both",
+      "template_en": "{frame_tag}could you clarify exactly how you {level_verb} {axis_b} in {axis_a}?{level_clause}",
+      "template_ko": "{frame_tag_ko}{axis_a} 맥락에서 {axis_b}{axis_b_particle} 구체적으로 어떻게 이어졌는지 설명해 주시겠습니까?"
+    },
+    "challenge": {
+      "name_ko": "압박형",
+      "axis_used": "both",
+      "template_en": "{frame_tag}what if {axis_a} had been far more constrained — could you still {level_verb} {axis_b} effectively?{level_clause}",
+      "template_ko": "{frame_tag_ko}{axis_a}{axis_a_particle} 지금보다 훨씬 제한적이었다면, 그래도 {axis_b}{axis_b_particle} 효과적으로 처리하실 수 있었을까요?"
+    },
+    "alternative_scenario": {
+      "name_ko": "대안 상황형",
+      "axis_used": "both",
+      "template_en": "{frame_tag}without {axis_a}, how would you {level_verb} {axis_b} differently?{level_clause}",
+      "template_ko": "{frame_tag_ko}{axis_a} 없이 {axis_b}{axis_b_particle} 어떻게 다르게 하셨을까요?"
+    },
+    "quantification": {
+      "name_ko": "수치화 요청형",
+      "axis_used": "both",
+      "template_en": "{frame_tag}when you {level_verb} {axis_b} in {axis_a}, can you put a number on the impact?{level_clause}",
+      "template_ko": "{frame_tag_ko}{axis_a} 맥락에서 {axis_b}{axis_b_particle} 처리했을 때 영향을 구체적인 수치로 말씀해 주시겠습니까?"
+    },
+    "reflection": {
+      "name_ko": "회고형",
+      "axis_used": "both",
+      "template_en": "{frame_tag}what would you {level_verb} differently about {axis_b} in {axis_a} next time?{level_clause}",
+      "template_ko": "{frame_tag_ko}{axis_a} 맥락에서, 다음에는 {axis_b}{axis_b_particle} 어떻게 다르게 하시겠습니까?"
+    }
+  },
+  "probe_order": ["clarification", "challenge", "alternative_scenario", "quantification", "reflection"],
+  "frame_tag": {
+    "narrative": "Looking back, ",
+    "hypothetical": "Hypothetically, ",
+    "comparative": "By comparison, ",
+    "cause_effect": "As a result, ",
+    "prioritization": "Priority-wise, "
+  },
+  "frame_tag_ko": {
+    "narrative": "돌이켜보면, ",
+    "hypothetical": "가정해보면, ",
+    "comparative": "비교하자면, ",
+    "cause_effect": "결과적으로, ",
+    "prioritization": "우선순위 관점에서, "
+  }
+}

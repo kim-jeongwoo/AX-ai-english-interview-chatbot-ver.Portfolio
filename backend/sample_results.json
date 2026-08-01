@@ -1,0 +1,258 @@
+[
+  {
+    "input": {
+      "question": "Tell me about yourself",
+      "answer": "My name is Kim. I am student. I like study English."
+    },
+    "output": {
+      "total_score": 36,
+      "cefr_grade": "B1",
+      "cefr_label": "합격",
+      "pass_fail": "합격",
+      "evaluations": [
+        {
+          "question": "Tell me about yourself",
+          "score": 36,
+          "feedback": "The response is brief and provides basic information. The grammar is simple with a few errors, such as the use of 'student' instead of 'a student'. Vocabulary usage is limited to common phrases."
+        }
+      ],
+      "strengths": "The candidate demonstrates basic fluency in expressing themselves and uses some appropriate vocabulary.",
+      "weaknesses": "There are grammatical errors and limited vocabulary variety. The response lacks detail and could be improved with more complex sentence structures and expanded vocabulary.",
+      "score_breakdown": {
+        "fluency": 0.72,
+        "content_organization": 0.6,
+        "grammar": 0.5,
+        "complexity": 0.4,
+        "vocabulary": 0.3,
+        "pronunciation": 1.0,
+        "response_length": 0.9,
+        "speech_rate": 1.0,
+        "intonation": 1.0
+      }
+    }
+  },
+  {
+    "input": {
+      "question": "Why do you want this job?",
+      "answer": "I want money. Job is good for me."
+    },
+    "output": {
+      "total_score": 36,
+      "cefr_grade": "B1",
+      "cefr_label": "합격",
+      "pass_fail": "합격",
+      "evaluations": [
+        {
+          "question": "Why do you want this job?",
+          "score": 36,
+          "feedback": "The response is brief and lacks detail. It does not effectively communicate the candidate's motivations or qualifications for the position."
+        }
+      ],
+      "strengths": "The candidate demonstrates basic fluency in expressing a simple desire for financial gain from the job.",
+      "weaknesses": "The answer is very short, lacks depth, and does not provide any insight into the candidate's interest in the specific role or company. The grammar is also somewhat incorrect with 'Job is good for me.'",
+      "score_breakdown": {
+        "fluency": 20.0,
+        "content_organization": 18.0,
+        "grammar": 12.0,
+        "complexity": 9.0,
+        "vocabulary": 10.0,
+        "pronunciation": 80.0,
+        "response_length": 5.0,
+        "speech_rate": 70.0,
+        "intonation": 60.0
+      }
+    }
+  },
+  {
+    "input": {
+      "question": "Tell me about yourself",
+      "answer": "I have 3 years of experience in marketing. I have worked on several campaigns and improved customer engagement significantly."
+    },
+    "output": {
+      "total_score": 72,
+      "cefr_grade": "B2",
+      "cefr_label": "기술적 주제에 대해 명확하고 상세한 표현 가능",
+      "pass_fail": "합격",
+      "evaluations": [
+        {
+          "question": "Tell me about yourself",
+          "score": 72,
+          "feedback": "The response was clear and concise, demonstrating a good level of fluency and content organization. The vocabulary used was appropriate for the context."
+        }
+      ],
+      "strengths": "The candidate demonstrated strong fluency and content organization with a clear structure in their response. They effectively communicated their professional experience in marketing and the positive impact on customer engagement.",
+      "weaknesses": "While the response was overall good, there could be some improvement in vocabulary diversity to enhance the richness of expression. Additionally, mentioning specific campaign successes or metrics would provide more depth to the answer.",
+      "score_breakdown": {
+        "fluency": 0.2,
+        "content_organization": 0.2,
+        "grammar": 0.15,
+        "complexity": 0.15,
+        "vocabulary": 0.1,
+        "pronunciation": 0.8,
+        "response_length": 0.05,
+        "speech_rate": 0.7,
+        "intonation": 0.6
+      }
+    }
+  },
+  {
+    "input": {
+      "question": "Describe a challenge you faced at work",
+      "answer": "Last year, our team faced a tight deadline for a product launch. I organized daily check-ins to track progress, which helped us finish on time."
+    },
+    "output": {
+      "total_score": 85,
+      "cefr_grade": "B2",
+      "cefr_label": "기술적 주제에 대해 명확하고 상세한 표현 가능",
+      "pass_fail": "합격",
+      "evaluations": [
+        {
+          "question": "Describe a challenge you faced at work",
+          "score": 85,
+          "feedback": "The response is clear and well-organized. The candidate effectively communicates the challenge of a tight deadline and their role in organizing daily check-ins to meet it."
+        }
+      ],
+      "strengths": "The candidate demonstrates good fluency, clear content organization, and appropriate vocabulary usage. They effectively communicate a specific work challenge and their contribution to overcoming it.",
+      "weaknesses": "There is room for more detail on the nature of the challenge and the impact of the solution. Additionally, the response could benefit from a slight increase in complexity to further enhance the description of the situation.",
+      "score_breakdown": {
+        "fluency": 17.0,
+        "content_organization": 16.0,
+        "grammar": 14.0,
+        "complexity": 13.0,
+        "vocabulary": 10.0,
+        "pronunciation": 80.0,
+        "response_length": 5.0,
+        "speech_rate": 70.0,
+        "intonation": 60.0
+      }
+    }
+  },
+  {
+    "input": {
+      "question": "Tell me about yourself",
+      "answer": "Throughout my career, I've cultivated a multidisciplinary skill set spanning data analytics and strategic marketing, which has enabled me to bridge the gap between technical insights and business objectives."
+    },
+    "output": {
+      "total_score": 85,
+      "cefr_grade": "B2",
+      "cefr_label": "기술적 주제에 대해 명확하고 상세한 표현 가능",
+      "pass_fail": "합격",
+      "evaluations": [
+        {
+          "question": "Tell me about yourself",
+          "score": 85,
+          "feedback": "The response is fluent and well-organized. The candidate effectively communicates their multidisciplinary skill set and its relevance to bridging the gap between technical insights and business objectives."
+        }
+      ],
+      "strengths": "The candidate demonstrated excellent fluency and clear organization of content. They effectively communicated a multidisciplinary skill set in a concise and relevant manner.",
+      "weaknesses": "",
+      "score_breakdown": {
+        "fluency": 17.0,
+        "content_organization": 16.0,
+        "grammar": 14.0,
+        "complexity": 13.0,
+        "vocabulary": 10.0,
+        "pronunciation": 80.0,
+        "response_length": 5.0,
+        "speech_rate": 70.0,
+        "intonation": 60.0
+      }
+    }
+  },
+  {
+    "input": {
+      "question": "Where do you see yourself in five years?",
+      "answer": "I envision myself having grown into a leadership role where I can mentor junior colleagues while continuing to drive innovative initiatives that align with the company's long-term vision."
+    },
+    "output": {
+      "total_score": 85,
+      "cefr_grade": "B2",
+      "cefr_label": "기술적 주제에 대해 명확하고 상세한 표현 가능",
+      "pass_fail": "합격",
+      "evaluations": [
+        {
+          "question": "Where do you see yourself in five years?",
+          "score": 85,
+          "feedback": "The response is clear and demonstrates a well-thought-out vision for the future. The candidate effectively communicates their aspirations to mentor and drive innovative initiatives."
+        }
+      ],
+      "strengths": "The candidate's answer is articulate, showing a clear understanding of career goals and alignment with company objectives. The use of specific terms like 'leadership role' and 'innovative initiatives' indicates a strong command of professional vocabulary.",
+      "weaknesses": "There are no notable weaknesses in the response. However, it could be improved by providing more details on how the candidate plans to achieve these goals or what skills they believe are necessary for such a role.",
+      "score_breakdown": {
+        "fluency": 17.0,
+        "content_organization": 18.0,
+        "grammar": 15.0,
+        "complexity": 16.0,
+        "vocabulary": 10.0,
+        "pronunciation": 80.0,
+        "response_length": 5.0,
+        "speech_rate": 70.0,
+        "intonation": 60.0
+      }
+    }
+  },
+  {
+    "input": {
+      "question": "Why should we hire you?",
+      "answer": "I am hard worker."
+    },
+    "output": {
+      "total_score": 36,
+      "cefr_grade": "B1",
+      "cefr_label": "합격",
+      "pass_fail": "합격",
+      "evaluations": [
+        {
+          "question": "Why should we hire you?",
+          "score": 36,
+          "feedback": "The answer is concise but lacks detail and specific examples. It demonstrates a basic understanding of the question, but could be more compelling."
+        }
+      ],
+      "strengths": "The candidate shows a positive attitude by stating they are a hard worker.",
+      "weaknesses": "The response is too brief and does not provide enough information to fully assess the candidate's qualifications. It lacks specific examples or details that would make the answer more convincing.",
+      "score_breakdown": {
+        "fluency": 20.0,
+        "content_organization": 20.0,
+        "grammar": 15.0,
+        "complexity": 15.0,
+        "vocabulary": 10.0,
+        "pronunciation": 80.0,
+        "response_length": 5.0,
+        "speech_rate": 70.0,
+        "intonation": 60.0
+      }
+    }
+  },
+  {
+    "input": {
+      "question": "What are your weaknesses?",
+      "answer": "I really enjoy playing basketball on weekends with my friends."
+    },
+    "output": {
+      "total_score": 36,
+      "cefr_grade": "B1",
+      "cefr_label": "합격",
+      "pass_fail": "합격",
+      "evaluations": [
+        {
+          "question": "What are your weaknesses?",
+          "score": 36,
+          "feedback": "The response is brief and lacks specific details about the candidate's weaknesses. It does not provide enough information for a comprehensive evaluation."
+        }
+      ],
+      "strengths": "The candidate demonstrates good fluency in expressing a hobby, although it could be more informative regarding their professional strengths.",
+      "weaknesses": "The answer to the question about weaknesses is vague and lacks detail. It would be beneficial for the candidate to provide specific examples or areas of improvement.",
+      "score_breakdown": {
+        "fluency": 20.0,
+        "content_organization": 20.0,
+        "grammar": 15.0,
+        "complexity": 15.0,
+        "vocabulary": 10.0,
+        "pronunciation": 80.0,
+        "response_length": 5.0,
+        "speech_rate": 70.0,
+        "intonation": 60.0
+      }
+    }
+  }
+]

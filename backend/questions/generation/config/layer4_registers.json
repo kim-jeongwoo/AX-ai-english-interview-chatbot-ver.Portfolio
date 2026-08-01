@@ -1,0 +1,35 @@
+{
+  "registers": {
+    "formal": {
+      "name_ko": "격식체",
+      "register_tag": "in a formal capacity, ",
+      "register_tag_ko": "격식을 갖춰 여쭙자면, ",
+      "template_en": "{frame_tag}{register_tag}how precisely did you {level_verb} {axis_b} in {axis_a}?{level_clause}",
+      "template_ko": "{frame_tag_ko}{register_tag_ko}{axis_a} 맥락에서 {axis_b}{axis_b_particle} 정확히 어떻게 처리하셨는지 말씀해 주시겠습니까?"
+    },
+    "conversational": {
+      "name_ko": "대화체",
+      "register_tag": "just curious, ",
+      "register_tag_ko": "편하게 여쭤볼게요, ",
+      "template_en": "{frame_tag}{register_tag}what was it like to {level_verb} {axis_b} in {axis_a}?{level_clause}",
+      "template_ko": "{frame_tag_ko}{register_tag_ko}{axis_a} 맥락에서 {axis_b}{axis_b_particle} 처리하시면서 어떠셨어요?"
+    },
+    "technical_precise": {
+      "name_ko": "기술 정밀체",
+      "register_tag": "for precision, ",
+      "register_tag_ko": "정밀하게 말씀드리자면, ",
+      "template_en": "{frame_tag}{register_tag}specify exactly how you {level_verb} {axis_b} in {axis_a}.{level_clause}",
+      "template_ko": "{frame_tag_ko}{register_tag_ko}{axis_a} 맥락에서 {axis_b}{axis_b_particle} 처리한 정확한 메커니즘을 명시해 주시겠습니까?"
+    }
+  },
+  "register_order": [
+    "formal",
+    "conversational",
+    "technical_precise"
+  ],
+  "register_id_suffix": {
+    "formal": "FORMAL",
+    "conversational": "CONVERSATIONAL",
+    "technical_precise": "TECHNICAL"
+  }
+}

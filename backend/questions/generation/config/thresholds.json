@@ -1,0 +1,9 @@
+{
+  "short_sentence_word_threshold": 12,
+  "medium_sentence_word_threshold": 20,
+  "short_sentence_similarity_threshold": 0.75,
+  "medium_sentence_similarity_threshold": 0.82,
+  "long_sentence_similarity_threshold": 0.9,
+  "opening_pattern_cap_tolerance": 0.02,
+  "leaf_topic_cap": 10
+}
